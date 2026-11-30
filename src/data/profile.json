@@ -15,7 +15,7 @@
     "twitter": ""
   },
   "stats": {
-    "projectsCompleted": 15,
+    "projectsCompleted": 20,
     "yearsExperience": 4,
     "clientsWorkedWith": 7,
     "openSourceContributions": 15
@@ -37,7 +37,10 @@
         "Three.js",
         "Monaco Editor",
         "HTML5 / CSS3",
-        "Bootstrap"
+        "Bootstrap",
+        "MapLibre GL",
+        "TanStack Query",
+        "shadcn/ui"
       ]
     },
     {
@@ -54,7 +57,11 @@
         "JWT / OAuth",
         "Central Auth / SSO",
         "WebSockets",
-        "Cron & Automation Jobs"
+        "Cron & Automation Jobs",
+        "Socket.IO",
+        "Redis",
+        "BullMQ",
+        "Argon2 / Secure Sessions"
       ]
     },
     {
@@ -70,7 +77,10 @@
         "Multi-provider Fallback",
         "AI Content Generation",
         "RAG-style Chatbots",
-        "Prompt Engineering"
+        "Prompt Engineering",
+        "Mistral",
+        "ONNX Runtime",
+        "OpenCV / Inpainting"
       ]
     },
     {
@@ -104,7 +114,9 @@
         "Cloudflare Pages",
         "Vercel",
         "Netlify",
-        "Secrets Mgmt (SOPS / age)"
+        "Secrets Mgmt (SOPS / age)",
+        "Caddy",
+        "Cloudflare R2 / Access"
       ]
     },
     {
@@ -120,7 +132,8 @@
         "Git / GitHub",
         "Postman",
         "VS Code",
-        "AI Coding Agents (Claude, Antigravity)"
+        "AI Coding Agents (Claude, Antigravity)",
+        "Vitest / Pytest"
       ]
     }
   ],

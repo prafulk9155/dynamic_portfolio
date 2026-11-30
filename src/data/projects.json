@@ -22,14 +22,18 @@
       "Nginx",
       "Cerebras",
       "Groq",
-      "Gemini"
+      "Gemini",
+      "MapLibre GL",
+      "Redis"
     ],
     "features": [
       "Central auth across three merged apps",
       "AI-generated daily mini mocks and weekly full-length papers",
       "Centralized CMS admin for users, plans and content",
       "AI with automatic Cerebras → Gemini/Groq fallback",
-      "Dev → staging → prod release flow on one VM"
+      "Dev → staging → prod release flow on one VM",
+      "Interactive World / India / State maps (2D, 3D terrain, globe) linked to PYQs and study topics",
+      "React + TypeScript CMS admin for subjects → chapters → topics, plans and coupons"
     ],
     "status": "In Progress",
     "teamSize": "Solo",
@@ -42,11 +46,155 @@
       "Auto-posting reels and videos",
       "Daily UPSC/PCS news ingestion"
     ],
-    "github": "https://github.com/prafulk9155",
-    "thumbnail": "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "github": "",
+    "thumbnail": "/thumbs/testseries-store.svg",
     "featured": true,
     "id": 13,
     "order": 1
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "clearframe",
+    "title": "ClearFrame — AI Watermark & Object Remover",
+    "shortDescription": "Remove watermarks, logos, timestamps and unwanted objects from images and videos in the browser, with a classic or LaMa AI inpainting engine.",
+    "fullDescription": "ClearFrame lets you paint over a mark (or auto-detect it), choose an engine — fast OpenCV Telea or LaMa AI inpainting via ONNX Runtime on CPU/GPU — and download a cleaned result. It handles video as background jobs with progress, anti-flicker temporal smoothing and preserved audio, and refines output with feathered seams, grain re-synthesis and LAB colour matching. Python/FastAPI backend, Dockerised, with tests.",
+    "category": [
+      "AI",
+      "Computer Vision",
+      "Full Stack"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "OpenCV",
+      "ONNX Runtime",
+      "LaMa",
+      "NumPy",
+      "Docker",
+      "Pytest"
+    ],
+    "features": [
+      "Two engines: OpenCV Telea and LaMa AI inpainting",
+      "Colour-select masking and auto-detection of static overlays",
+      "Video processing with progress, anti-flicker smoothing and audio kept",
+      "Seam feathering, grain re-synthesis and LAB colour matching",
+      "Natural / Crisp / Vivid / Matte output filters",
+      "Before/after comparison slider"
+    ],
+    "status": "Completed",
+    "timeline": "2026",
+    "challenges": [
+      "Keeping inpainted video temporally stable without flicker",
+      "Running a deep inpainting model fast enough on CPU"
+    ],
+    "futureImprovements": [
+      "Batch processing",
+      "GPU queue for long videos"
+    ],
+    "github": "https://github.com/prafulk9155/clearframe",
+    "thumbnail": "/thumbs/clearframe.svg",
+    "featured": true,
+    "id": 17,
+    "order": 2
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "pulse-messaging",
+    "title": "Pulse — Real-Time Messaging",
+    "shortDescription": "1-to-1 real-time chat with a live posts feed: receipts, typing, presence, chat requests, file sharing and hardened auth.",
+    "fullDescription": "Pulse is a real-time messaging app built on Next.js 16 (App Router) with a custom Socket.IO server scaled via Redis. It supports text, emoji, images and documents with reply/edit/delete, sent/delivered/read receipts, typing indicators and presence. New contacts go through chat requests; users can block, report and control discoverability. Accounts use Argon2id hashing, HttpOnly sliding sessions, lockout and rate limits, email verification and an active-sessions list. Files live in Cloudflare R2 behind short-lived signed URLs.",
+    "category": [
+      "Full Stack",
+      "Real-Time",
+      "Social"
+    ],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Socket.IO",
+      "Redis",
+      "MongoDB",
+      "Cloudflare R2",
+      "TanStack Query",
+      "Argon2",
+      "Vitest"
+    ],
+    "features": [
+      "Read receipts, typing indicators and presence",
+      "Chat requests, blocking and privacy controls",
+      "Live posts feed",
+      "Argon2id auth, lockout, rate limits, session management",
+      "Files on Cloudflare R2 via signed URLs",
+      "Horizontally scalable sockets with Redis adapter"
+    ],
+    "status": "Completed",
+    "timeline": "Oct 2026",
+    "challenges": [
+      "Reliable delivery/read state across multiple socket servers",
+      "Secure file sharing without exposing storage"
+    ],
+    "futureImprovements": [
+      "Group chats",
+      "Push notifications"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/pulse-messaging.svg",
+    "featured": true,
+    "id": 19,
+    "order": 3
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "ai-product-chatbot",
+    "title": "AI Product Chatbot",
+    "shortDescription": "One chatbot service for all my products — answers only from each product's knowledge base, with Cerebras → Groq → Gemini fallback.",
+    "fullDescription": "A single self-hosted chatbot service shared by all my products. Each product's FAQs, features, pricing and policies live in MariaDB/MySQL; the bot retrieves the relevant rows with MySQL FULLTEXT search (no vector DB) and answers only from them, streaming word by word. LLM providers are tried in order with automatic fallback on rate limits or errors. Embeds on any site with one script tag, exposes a REST API, and includes an admin page with a test console and a list of unanswered questions. Runs on ~60 MB RAM.",
+    "category": [
+      "AI",
+      "Backend",
+      "SaaS"
+    ],
+    "techStack": [
+      "Node.js",
+      "MariaDB",
+      "MySQL FULLTEXT",
+      "Cerebras",
+      "Groq",
+      "Gemini",
+      "Docker"
+    ],
+    "features": [
+      "Grounded answers from per-product knowledge",
+      "Multi-provider LLM fallback (Cerebras → Groq → Gemini)",
+      "Streaming replies",
+      "One-line embeddable chat widget + REST API",
+      "Admin: knowledge import, test console, unanswered questions",
+      "~60 MB RAM, no vector DB"
+    ],
+    "status": "In Progress",
+    "timeline": "Nov 2026 – Present",
+    "challenges": [
+      "Good retrieval without embeddings or a vector DB",
+      "Never getting stuck when one LLM provider rate-limits"
+    ],
+    "futureImprovements": [
+      "Per-product analytics",
+      "Optional embeddings for larger knowledge bases"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/ai-product-chatbot.svg",
+    "featured": true,
+    "id": 18,
+    "order": 4
   },
   {
     "role": "Full Stack Developer",
@@ -73,10 +221,11 @@
       "Tauri"
     ],
     "features": [
-      "Browse and inspect Tantivy indexes",
-      "Query editor powered by Monaco",
-      "Index stats and charts with Recharts",
-      "16-endpoint REST backend",
+      "Open a local index; browse schema, stats and segments",
+      "Interactive search with a Monaco query editor",
+      "Create, update, delete and bulk-edit documents",
+      "Export results as JSON or CSV",
+      "Sample 1,000-document mock index for testing",
       "Tauri desktop build with dongle login and live update"
     ],
     "status": "In Progress",
@@ -90,11 +239,56 @@
       "Index schema editor",
       "Cluster/multi-index views"
     ],
-    "github": "https://github.com/prafulk9155",
-    "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "featured": true,
+    "github": "https://github.com/prafulk9155/tantivy-index-viewer",
+    "thumbnail": "/thumbs/tantivy-viewer-manager.svg",
+    "featured": false,
     "id": 14,
-    "order": 2
+    "order": 5
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "server-dashboard",
+    "title": "Server Dashboard",
+    "shortDescription": "Live manager for my Oracle Cloud VM: CPU, RAM, disk, network, per-container stats, live logs and container restart/stop/start.",
+    "fullDescription": "A lightweight live dashboard for my Oracle Cloud API server. A zero-dependency Node 22 agent (~45 MB RAM) runs in Docker behind Caddy, reads host metrics and logs read-only, and talks to the Docker socket; a static UI on Cloudflare Pages streams a snapshot every 2 seconds over NDJSON. Protected with a bearer token and Cloudflare Access.",
+    "category": [
+      "DevOps",
+      "Monitoring",
+      "Full Stack"
+    ],
+    "techStack": [
+      "Node.js",
+      "Docker",
+      "Caddy",
+      "Cloudflare Pages",
+      "Cloudflare Access",
+      "Oracle Cloud"
+    ],
+    "features": [
+      "Host CPU, RAM, swap, disk and network in real time",
+      "Per-container CPU/RAM and live log streaming",
+      "Host log viewer (syslog, auth.log, kern.log…)",
+      "Container restart / stop / start",
+      "Zero-dependency agent, ~45 MB RAM"
+    ],
+    "status": "Completed",
+    "timeline": "Nov 2026",
+    "challenges": [
+      "Exposing host metrics safely from inside a container",
+      "Keeping the agent tiny on a 1 GB VM"
+    ],
+    "futureImprovements": [
+      "Alerting",
+      "Multi-server view"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/server-dashboard.svg",
+    "featured": false,
+    "id": 20,
+    "order": 6
   },
   {
     "id": 3,
@@ -140,8 +334,143 @@
     "screenshots": [
       "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
-    "featured": true,
-    "order": 3
+    "featured": false,
+    "order": 7
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "exam-maps",
+    "title": "Exam Maps (testseries.store/maps)",
+    "shortDescription": "Map-learning module for exam prep: World, India and State maps in 2D, 3D terrain and globe, with clickable places, exam facts and PYQs.",
+    "fullDescription": "The maps section of testseries.store. A React + MapLibre GL app shows World, India and State (Bihar first) maps in 2D, 3D terrain and globe views, with clickable places linked to exam facts, previous-year questions and study topics. An Express + MongoDB API shares the platform's login through RS256 JWT verification against the main API's public keys, and premium layers unlock by entitlement.",
+    "category": [
+      "Full Stack",
+      "EdTech",
+      "Maps"
+    ],
+    "techStack": [
+      "React",
+      "Vite",
+      "MapLibre GL",
+      "Express.js",
+      "MongoDB",
+      "JWT (RS256 / JWKS)",
+      "Docker"
+    ],
+    "features": [
+      "2D, 3D terrain and globe views",
+      "Clickable places with exam facts and PYQs",
+      "Links into study topics",
+      "Shared SSO via JWKS-verified tokens",
+      "Premium layers by entitlement"
+    ],
+    "status": "In Progress",
+    "timeline": "Nov 2026 – Present",
+    "challenges": [
+      "Sharing auth across services without a shared user table"
+    ],
+    "futureImprovements": [
+      "More states",
+      "Map-based quizzes"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/exam-maps.svg",
+    "featured": false,
+    "id": 21,
+    "order": 8
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "slug": "devtoolsbin",
+    "title": "DevToolsBin",
+    "shortDescription": "20+ browser-based developer tools (JSON, JWT, regex, SQL, CSV charts, API client, QR, diff) plus interview prep with an AI mock interviewer.",
+    "fullDescription": "DevToolsBin bundles everyday developer utilities that run entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
+    "category": [
+      "Frontend",
+      "Developer Tools",
+      "AI"
+    ],
+    "techStack": [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Chart.js",
+      "Recharts",
+      "PDF.js",
+      "SheetJS",
+      "Vercel"
+    ],
+    "features": [
+      "20+ client-side developer tools",
+      "CSV viewer with instant charts",
+      "API client and database toolkit",
+      "ATS resume scorer",
+      "Interview prep with AI mock interviewer and progress tracking",
+      "Per-tool SEO pages, favourites and recent tools"
+    ],
+    "status": "In Progress",
+    "teamSize": "Solo",
+    "timeline": "2026 – Present",
+    "challenges": [
+      "Making AI interview feedback useful rather than generic"
+    ],
+    "futureImprovements": [
+      "More tools",
+      "Saved interview history"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/devtoolsbin.svg",
+    "featured": false,
+    "id": 15,
+    "order": 9
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "slug": "two-of-us",
+    "title": "Two of Us — Couple Life Game",
+    "shortDescription": "Interactive couple-lifestyle web game (home, dates, rides, trips, plans) with 3D scenes, designed from an Indian perspective.",
+    "fullDescription": "A couple-friendly web game where two people build a shared life — home, date nights, rides, trips and plans. Built with Next.js end to end, MongoDB Atlas for data, Three.js 3D scenes and motion UI, deployed on Vercel with a branch + PR workflow.",
+    "category": [
+      "Full Stack",
+      "Game",
+      "3D"
+    ],
+    "techStack": [
+      "Next.js",
+      "React",
+      "Three.js",
+      "Framer Motion",
+      "MongoDB Atlas",
+      "Vercel"
+    ],
+    "features": [
+      "3D scenes with Three.js",
+      "Desi date nights, couple chat and living-together features",
+      "Full-stack Next.js app",
+      "Deployed on Vercel"
+    ],
+    "status": "In Progress",
+    "teamSize": "Solo",
+    "timeline": "2026 – Present",
+    "challenges": [
+      "Keeping 3D scenes smooth on mobile browsers"
+    ],
+    "futureImprovements": [
+      "More mini-games",
+      "Shared memories timeline"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/two-of-us.svg",
+    "featured": false,
+    "id": 16,
+    "order": 10
   },
   {
     "id": 1,
@@ -189,8 +518,8 @@
     "screenshots": [
       "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
-    "featured": true,
-    "order": 4
+    "featured": false,
+    "order": 11
   },
   {
     "id": 2,
@@ -237,7 +566,7 @@
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 5
+    "order": 12
   },
   {
     "id": 4,
@@ -286,7 +615,7 @@
       "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 6
+    "order": 13
   },
   {
     "id": 5,
@@ -335,7 +664,7 @@
       "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 7
+    "order": 14
   },
   {
     "id": 6,
@@ -380,7 +709,7 @@
     "thumbnail": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 8
+    "order": 15
   },
   {
     "id": 7,
@@ -426,7 +755,7 @@
     "thumbnail": "https://images.pexels.com/photos/164634/pexels-photo-164634.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 9
+    "order": 16
   },
   {
     "id": 8,
@@ -470,7 +799,7 @@
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 10
+    "order": 17
   },
   {
     "id": 9,
@@ -514,7 +843,7 @@
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 11
+    "order": 18
   },
   {
     "id": 10,
@@ -557,7 +886,7 @@
     "thumbnail": "https://images.pexels.com/photos/8294554/pexels-photo-8294554.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 12
+    "order": 19
   },
   {
     "id": 11,
@@ -602,7 +931,7 @@
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 13
+    "order": 20
   },
   {
     "id": 12,
@@ -646,89 +975,89 @@
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 14
+    "order": 21
   },
   {
     "role": "Full Stack Developer",
     "screenshots": [],
     "liveDemo": "",
-    "slug": "devtoolsbin",
-    "title": "DevToolsBin",
-    "shortDescription": "Developer-tools website with an interview-prep section and an AI mock interviewer.",
-    "fullDescription": "DevToolsBin is a collection of everyday developer utilities plus an interview-preparation section, including an AI mock interviewer for practicing technical interviews.",
-    "category": [
-      "Frontend",
-      "Developer Tools",
-      "AI"
-    ],
-    "techStack": [
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "LLM APIs"
-    ],
-    "features": [
-      "Everyday developer utilities in one place",
-      "Interview-prep section",
-      "AI mock interviewer"
-    ],
-    "status": "In Progress",
     "teamSize": "Solo",
-    "timeline": "2026 – Present",
-    "challenges": [
-      "Making AI interview feedback useful rather than generic"
-    ],
-    "futureImprovements": [
-      "More tools",
-      "Saved interview history"
-    ],
-    "github": "https://github.com/prafulk9155/devtoolsbin",
-    "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "featured": false,
-    "id": 15,
-    "order": 15
-  },
-  {
-    "role": "Full Stack Developer",
-    "screenshots": [],
-    "liveDemo": "",
-    "slug": "two-of-us",
-    "title": "Two of Us — Couple Life Game",
-    "shortDescription": "Interactive couple-lifestyle web game (home, dates, rides, trips, plans) with 3D scenes, designed from an Indian perspective.",
-    "fullDescription": "A couple-friendly web game where two people build a shared life — home, date nights, rides, trips and plans. Built with Next.js end to end, MongoDB Atlas for data, Three.js 3D scenes and motion UI, deployed on Vercel with a branch + PR workflow.",
+    "slug": "customer-support-chat",
+    "title": "Customer Support Chat System",
+    "shortDescription": "Real-time customer-support chat with separate customer and agent interfaces, queued with BullMQ and Redis.",
+    "fullDescription": "A real-time support chat where customers start conversations instantly and support agents reply from an admin interface. Built on Express and Socket.IO with MongoDB for history, and Redis + BullMQ for background jobs.",
     "category": [
       "Full Stack",
-      "Game",
-      "3D"
+      "Real-Time"
     ],
     "techStack": [
-      "Next.js",
       "React",
-      "Three.js",
-      "Framer Motion",
-      "MongoDB Atlas",
-      "Vercel"
+      "Node.js",
+      "Express.js",
+      "Socket.IO",
+      "MongoDB",
+      "Redis",
+      "BullMQ"
     ],
     "features": [
-      "3D scenes with Three.js",
-      "Desi date nights, couple chat and living-together features",
-      "Full-stack Next.js app",
-      "Deployed on Vercel"
+      "Instant customer ↔ agent messaging",
+      "Separate customer and agent interfaces",
+      "Persistent chat history",
+      "Background jobs with BullMQ"
     ],
-    "status": "In Progress",
-    "teamSize": "Solo",
-    "timeline": "2026 – Present",
+    "status": "Completed",
+    "timeline": "Feb 2026",
     "challenges": [
-      "Keeping 3D scenes smooth on mobile browsers"
+      "Routing conversations to available agents in real time"
     ],
     "futureImprovements": [
-      "More mini-games",
-      "Shared memories timeline"
+      "Canned responses",
+      "Chat analytics"
     ],
-    "github": "https://github.com/prafulk9155/vite-react",
-    "thumbnail": "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "github": "",
+    "thumbnail": "/thumbs/customer-support-chat.svg",
     "featured": false,
-    "id": 16,
-    "order": 16
+    "id": 22,
+    "order": 22
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "task-priority-ai",
+    "title": "Task Priority AI",
+    "shortDescription": "FastAPI service that classifies tasks into the Eisenhower Matrix using an LLM, factoring in due date and energy level.",
+    "fullDescription": "A small FastAPI app that sends each task's description, due date and energy level to Mistral and classifies it into the Eisenhower Matrix (Do First / Schedule / Delegate / Eliminate), with a simple frontend.",
+    "category": [
+      "AI",
+      "Backend",
+      "Productivity"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "Mistral AI",
+      "Pydantic",
+      "httpx"
+    ],
+    "features": [
+      "LLM-based Eisenhower classification",
+      "Considers due date and energy level",
+      "Simple REST API and frontend"
+    ],
+    "status": "Completed",
+    "timeline": "Aug 2025",
+    "challenges": [
+      "Getting consistent, parseable output from the model"
+    ],
+    "futureImprovements": [
+      "Calendar sync"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/task-priority-ai.svg",
+    "featured": false,
+    "id": 23,
+    "order": 23
   }
 ]
