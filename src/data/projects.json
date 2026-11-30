@@ -667,97 +667,6 @@
     "order": 14
   },
   {
-    "id": 6,
-    "slug": "chat-app",
-    "title": "Chat App — Real-Time Collaboration",
-    "shortDescription": "Real-time chat application for team collaboration built with JavaScript and WebSocket technology.",
-    "fullDescription": "A real-time chat application built for team collaboration. Supports live messaging, multiple chat rooms, and user presence indicators. Built with JavaScript on both frontend and backend, leveraging WebSocket for low-latency bidirectional communication.",
-    "category": [
-      "Full Stack",
-      "Real-Time",
-      "Communication"
-    ],
-    "techStack": [
-      "JavaScript",
-      "Node.js",
-      "WebSocket",
-      "HTML5",
-      "CSS3"
-    ],
-    "features": [
-      "Real-time messaging with WebSocket",
-      "Multiple chat rooms/channels",
-      "User presence and online indicators",
-      "Message history",
-      "Responsive UI for desktop and mobile"
-    ],
-    "status": "Completed",
-    "role": "Full Stack Developer",
-    "teamSize": "Solo",
-    "timeline": "Oct 2024 – Feb 2026",
-    "challenges": [
-      "Managing WebSocket connections at scale",
-      "Ensuring message ordering and delivery guarantees"
-    ],
-    "futureImprovements": [
-      "File sharing",
-      "End-to-end encryption",
-      "Video calls"
-    ],
-    "github": "https://github.com/prafulk9155/chat-app",
-    "liveDemo": "",
-    "thumbnail": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [],
-    "featured": false,
-    "order": 15
-  },
-  {
-    "id": 7,
-    "slug": "car-rental-app",
-    "title": "Car Rental Application",
-    "shortDescription": "Full-featured car rental web application for customers to browse, book, and manage vehicle rentals.",
-    "fullDescription": "A full-featured car rental platform built with JavaScript, allowing customers to browse available vehicles, make bookings, and manage their rentals. Includes an admin panel for fleet management, booking confirmations, and customer records. One of Praful's starred repositories on GitHub.",
-    "category": [
-      "Full Stack",
-      "E-Commerce",
-      "JavaScript"
-    ],
-    "techStack": [
-      "JavaScript",
-      "Node.js",
-      "Express.js",
-      "HTML5",
-      "CSS3",
-      "MongoDB"
-    ],
-    "features": [
-      "Vehicle browsing with search and filters",
-      "Booking and reservation management",
-      "Admin panel for fleet and customer management",
-      "Booking confirmation and status tracking",
-      "Responsive design for all devices"
-    ],
-    "status": "Completed",
-    "role": "Full Stack Developer",
-    "teamSize": "Solo",
-    "timeline": "Aug 2024 – Mar 2025",
-    "challenges": [
-      "Building availability logic to prevent double bookings",
-      "Managing large vehicle image assets efficiently"
-    ],
-    "futureImprovements": [
-      "Payment gateway integration",
-      "GPS tracking",
-      "Mobile app"
-    ],
-    "github": "https://github.com/prafulk9155/car_rental_app",
-    "liveDemo": "",
-    "thumbnail": "https://images.pexels.com/photos/164634/pexels-photo-164634.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [],
-    "featured": false,
-    "order": 16
-  },
-  {
     "id": 8,
     "slug": "seo-blog-generator",
     "title": "SEO Blog Generator API",
@@ -799,7 +708,7 @@
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 17
+    "order": 15
   },
   {
     "id": 9,
@@ -843,50 +752,7 @@
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 18
-  },
-  {
-    "id": 10,
-    "slug": "chatbot-ui",
-    "title": "Chatbot UI",
-    "shortDescription": "A clean, responsive chatbot interface built with HTML and CSS — ready to integrate with any backend AI service.",
-    "fullDescription": "A polished chatbot UI built with HTML and CSS, designed to be easily integrated with any backend AI or NLP service. Features a smooth chat bubble interface, typing indicators, and a mobile-friendly layout. Useful as a starter template for AI assistants or customer support bots.",
-    "category": [
-      "Frontend",
-      "AI",
-      "UI Component"
-    ],
-    "techStack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "features": [
-      "Clean chat bubble interface",
-      "Typing indicator animation",
-      "Mobile-responsive design",
-      "Easy to integrate with any AI backend",
-      "Customisable theme and branding"
-    ],
-    "status": "Completed",
-    "role": "Frontend Developer",
-    "teamSize": "Solo",
-    "timeline": "Oct 2024 – Oct 2025",
-    "challenges": [
-      "Creating smooth CSS animations for a natural chat feel",
-      "Ensuring accessibility compliance in the chat interface"
-    ],
-    "futureImprovements": [
-      "Voice input",
-      "File attachment support",
-      "Multi-language support"
-    ],
-    "github": "https://github.com/prafulk9155/chatbot_ui",
-    "liveDemo": "",
-    "thumbnail": "https://images.pexels.com/photos/8294554/pexels-photo-8294554.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [],
-    "featured": false,
-    "order": 19
+    "order": 16
   },
   {
     "id": 11,
@@ -931,7 +797,7 @@
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 20
+    "order": 17
   },
   {
     "id": 12,
@@ -975,7 +841,7 @@
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 21
+    "order": 18
   },
   {
     "role": "Full Stack Developer",
@@ -1018,7 +884,7 @@
     "thumbnail": "/thumbs/customer-support-chat.svg",
     "featured": false,
     "id": 22,
-    "order": 22
+    "order": 19
   },
   {
     "role": "Full Stack Developer",
@@ -1058,6 +924,6 @@
     "thumbnail": "/thumbs/task-priority-ai.svg",
     "featured": false,
     "id": 23,
-    "order": 23
+    "order": 20
   }
 ]
