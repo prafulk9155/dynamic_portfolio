@@ -3,6 +3,7 @@ import { Code2, Brain, Cloud, GitBranch, Server, Database, MapPin, Mail, Calenda
 import SectionHeading from '../components/ui/SectionHeading';
 import profile from '../data/profile.json';
 import { ANIMATION_VARIANTS } from '../utils/constants';
+import SkillGroups from '../components/sections/SkillGroups';
 
 const serviceIcons: Record<string, React.ElementType> = {
   code: Code2,
@@ -48,13 +49,13 @@ export default function AboutPage() {
                   </div>
                   {'phone' in profile && (
                     <div className="flex items-center gap-2 text-sm text-slate-400">
-                      <Phone className="h-4 w-4 text-slate-500" /> {(profile as any).phone}
+                      <Phone className="h-4 w-4 text-slate-500" /> {profile.phone}
                     </div>
                   )}
                   {'website' in profile && (
                     <div className="flex items-center gap-2 text-sm text-slate-400">
                       <ExternalLink className="h-4 w-4 text-slate-500" />
-                      <a href={(profile as any).website} target="_blank" rel="noopener noreferrer" className="hover:text-teal-400 transition-colors truncate">{(profile as any).website}</a>
+                      <a href={profile.website} target="_blank" rel="noopener noreferrer" className="hover:text-teal-400 transition-colors truncate">{profile.website}</a>
                     </div>
                   )}
                 </div>
@@ -116,7 +117,7 @@ export default function AboutPage() {
 
         <div className="mt-12">
           <h3 className="mb-6 text-center text-xl font-semibold text-slate-200">Services I Offer</h3>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {profile.services.map((service, i) => {
               const Icon = serviceIcons[service.icon] || Code2;
               return (
@@ -141,27 +142,7 @@ export default function AboutPage() {
 
         <div className="mt-12">
           <h3 className="mb-6 text-center text-xl font-semibold text-slate-200">Skills</h3>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {profile.skills.map((group, i) => (
-              <motion.div
-                key={group.category}
-                initial={ANIMATION_VARIANTS.fadeInUp.initial}
-                whileInView={ANIMATION_VARIANTS.fadeInUp.animate}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="rounded-xl border border-slate-700/50 bg-slate-800/50 p-6 backdrop-blur-sm"
-              >
-                <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider text-teal-400">{group.category}</h4>
-                <div className="flex flex-wrap gap-2">
-                  {group.items.map((skill) => (
-                    <span key={skill} className="rounded-lg bg-slate-700/50 px-3 py-1.5 text-sm text-slate-300">
-                      {skill}
-                    </span>
-                  ))}
-                </div>
-              </motion.div>
-            ))}
-          </div>
+          <SkillGroups interactive={false} />
         </div>
       </div>
     </section>
