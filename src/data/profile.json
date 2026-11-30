@@ -2,7 +2,7 @@
   "name": "Praful Kumar",
   "title": "Full Stack Engineer | React | Angular | Node.js | Python | AI/LLM Apps",
   "tagline": "Building scalable web applications that solve real-world problems",
-  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), integrate LLMs (Cerebras, Groq, Gemini, Ollama) into real products, and self-host my own stack on Oracle Cloud with Docker, Nginx and staged dev → staging → prod releases.",
+  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), integrate LLMs (Cerebras, Groq, Gemini, Ollama) into real products, and self-host my own stack on cloud VMs with Docker, Nginx and staged dev → staging → prod releases.",
   "location": "New Delhi, India",
   "email": "Prafulk9155@gmail.com",
   "phone": "+91 8340735961",
@@ -15,7 +15,7 @@
     "twitter": ""
   },
   "stats": {
-    "projectsCompleted": 15,
+    "projectsCompleted": 20,
     "yearsExperience": 4,
     "clientsWorkedWith": 7,
     "openSourceContributions": 15
@@ -37,7 +37,10 @@
         "Three.js",
         "Monaco Editor",
         "HTML5 / CSS3",
-        "Bootstrap"
+        "Bootstrap",
+        "MapLibre GL",
+        "TanStack Query",
+        "shadcn/ui"
       ]
     },
     {
@@ -54,7 +57,11 @@
         "JWT / OAuth",
         "Central Auth / SSO",
         "WebSockets",
-        "Cron & Automation Jobs"
+        "Cron & Automation Jobs",
+        "Socket.IO",
+        "Redis",
+        "BullMQ",
+        "Argon2 / Secure Sessions"
       ]
     },
     {
@@ -70,7 +77,10 @@
         "Multi-provider Fallback",
         "AI Content Generation",
         "RAG-style Chatbots",
-        "Prompt Engineering"
+        "Prompt Engineering",
+        "Mistral",
+        "ONNX Runtime",
+        "OpenCV / Inpainting"
       ]
     },
     {
@@ -104,7 +114,9 @@
         "Cloudflare Pages",
         "Vercel",
         "Netlify",
-        "Secrets Mgmt (SOPS / age)"
+        "Secrets Mgmt (SOPS / age)",
+        "Caddy",
+        "Cloudflare R2 / Access"
       ]
     },
     {
@@ -120,7 +132,8 @@
         "Git / GitHub",
         "Postman",
         "VS Code",
-        "AI Coding Agents (Claude, Antigravity)"
+        "AI Coding Agents (Claude, Antigravity)",
+        "Vitest / Pytest"
       ]
     }
   ],
@@ -166,7 +179,7 @@
     {
       "title": "Cloud & Self-Hosting",
       "icon": "cloud",
-      "description": "Deploying on Oracle Cloud and AWS with Docker, Nginx, CI/CD and a dev → staging → prod release flow — production-grade at low cost"
+      "description": "Deploying on self-hosted cloud VMs and AWS with Docker, Nginx, CI/CD and a dev → staging → prod release flow — production-grade at low cost"
     },
     {
       "title": "Database Optimization",
@@ -213,7 +226,7 @@
     },
     {
       "year": "2026",
-      "event": "Launched testseries.store — merged three exam-prep apps behind central auth, self-hosted on Oracle Cloud with AI-generated mocks"
+      "event": "Launched a unified exam-prep platform — merged three apps behind central auth, self-hosted, with AI-generated mocks"
     }
   ],
   "education": [
