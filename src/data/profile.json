@@ -1,8 +1,8 @@
 {
   "name": "Praful Kumar",
-  "title": "Full Stack Engineer | React | Angular | Node.js | Python | AWS",
+  "title": "Full Stack Engineer | React | Angular | Node.js | Python | AI/LLM Apps",
   "tagline": "Building scalable web applications that solve real-world problems",
-  "bio": "Full Stack Engineer with 3+ years of experience designing and building scalable web applications using React, Angular, Node.js, and Python. Skilled in REST API development, microservices architecture, and cloud deployment on AWS. Experienced in building search systems with Elasticsearch, optimizing databases, and implementing CI/CD pipelines for automated deployments.",
+  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), integrate LLMs (Cerebras, Groq, Gemini, Ollama) into real products, and self-host my own stack on Oracle Cloud with Docker, Nginx and staged dev → staging → prod releases.",
   "location": "New Delhi, India",
   "email": "Prafulk9155@gmail.com",
   "phone": "+91 8340735961",
@@ -15,31 +15,113 @@
     "twitter": ""
   },
   "stats": {
-    "projectsCompleted": 10,
-    "yearsExperience": 3,
+    "projectsCompleted": 15,
+    "yearsExperience": 4,
     "clientsWorkedWith": 7,
     "openSourceContributions": 15
   },
   "skills": [
     {
       "category": "Frontend",
-      "items": ["React.js", "Angular", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"]
+      "icon": "layout",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Angular",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Tailwind CSS",
+        "Material UI",
+        "Zustand",
+        "Framer Motion",
+        "Three.js",
+        "Monaco Editor",
+        "HTML5 / CSS3",
+        "Bootstrap"
+      ]
     },
     {
       "category": "Backend",
-      "items": ["Node.js", "Express.js", "Python", "FastAPI", "REST API Development", "Microservices", "JWT / OAuth"]
+      "icon": "server",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "Python",
+        "FastAPI",
+        "PHP",
+        "REST API Design",
+        "Microservices",
+        "JWT / OAuth",
+        "Central Auth / SSO",
+        "WebSockets",
+        "Cron & Automation Jobs"
+      ]
     },
     {
-      "category": "Databases",
-      "items": ["MongoDB", "MySQL", "Elasticsearch", "Query Optimization", "Indexing", "Data Modeling"]
+      "category": "AI & LLM",
+      "icon": "sparkles",
+      "items": [
+        "LLM API Integration",
+        "Cerebras",
+        "Groq",
+        "Google Gemini",
+        "Ollama (self-hosted)",
+        "Hugging Face",
+        "Multi-provider Fallback",
+        "AI Content Generation",
+        "RAG-style Chatbots",
+        "Prompt Engineering"
+      ]
     },
     {
-      "category": "Cloud & DevOps",
-      "items": ["AWS (EC2, S3, Lambda)", "Docker", "CI/CD Pipelines", "Linux Server Administration", "Apache", "Nginx"]
+      "category": "Databases & Search",
+      "icon": "database",
+      "items": [
+        "MySQL",
+        "MariaDB",
+        "MongoDB",
+        "MongoDB Atlas",
+        "Supabase",
+        "Elasticsearch",
+        "Tantivy",
+        "Query Optimization",
+        "Indexing",
+        "Data Modeling"
+      ]
     },
     {
-      "category": "Tools",
-      "items": ["Git", "GitHub", "Postman", "VS Code", "Angular Native", "Chart.js", "ApexCharts", "ECharts"]
+      "category": "Cloud, DevOps & Hosting",
+      "icon": "cloud",
+      "items": [
+        "Oracle Cloud (OCI)",
+        "AWS (EC2, S3, Lambda)",
+        "Docker",
+        "Nginx",
+        "Apache",
+        "Linux Server Admin",
+        "CI/CD Pipelines",
+        "Dev → Staging → Prod Flow",
+        "Cloudflare Pages",
+        "Vercel",
+        "Netlify",
+        "Secrets Mgmt (SOPS / age)"
+      ]
+    },
+    {
+      "category": "Desktop, Data Viz & Tools",
+      "icon": "wrench",
+      "items": [
+        "Tauri (Desktop Apps)",
+        "Angular Native",
+        "Recharts",
+        "Chart.js",
+        "ApexCharts",
+        "ECharts",
+        "Git / GitHub",
+        "Postman",
+        "VS Code",
+        "AI Coding Agents (Claude, Antigravity)"
+      ]
     }
   ],
   "experience": [
@@ -77,9 +159,14 @@
       "icon": "server"
     },
     {
-      "title": "Cloud Deployment (AWS)",
-      "description": "Cloud deployments on AWS (EC2, S3, Lambda) with performance optimization, security best practices, and CI/CD pipelines",
-      "icon": "cloud"
+      "title": "AI Integration",
+      "icon": "brain",
+      "description": "Adding LLM features to real products — chatbots over your own data, AI-generated content, and multi-provider fallback (Cerebras, Groq, Gemini, Ollama)"
+    },
+    {
+      "title": "Cloud & Self-Hosting",
+      "icon": "cloud",
+      "description": "Deploying on Oracle Cloud and AWS with Docker, Nginx, CI/CD and a dev → staging → prod release flow — production-grade at low cost"
     },
     {
       "title": "Database Optimization",
@@ -88,13 +175,46 @@
     }
   ],
   "journey": [
-    { "year": "2022", "event": "Graduated with MCA from Dr. Shyama Prasad Mukherjee University, Ranchi" },
-    { "year": "2022", "event": "Joined Oges Solutions as Web Developer — built dynamic web apps with PHP, Angular & MySQL" },
-    { "year": "2023", "event": "Promoted to Full Stack Developer (Project Engineer III) — delivered 7+ MERN & Angular applications" },
-    { "year": "2023", "event": "Deployed cloud infrastructure on AWS (EC2, S3) and implemented CI/CD pipelines" },
-    { "year": "2024", "event": "Built Data Analytics Platform & Heavy Vehicle Management System with FastAPI and Angular Native" },
-    { "year": "2025", "event": "Joined Taxmann Technologies — leading Angular/React frontend and Node.js/FastAPI backend development" },
-    { "year": "2025", "event": "Implemented Elasticsearch-powered full-text search and scalable microservices architecture" }
+    {
+      "year": "2022",
+      "event": "Graduated with MCA from Dr. Shyama Prasad Mukherjee University, Ranchi"
+    },
+    {
+      "year": "2022",
+      "event": "Joined Oges Solutions as Web Developer — built dynamic web apps with PHP, Angular & MySQL"
+    },
+    {
+      "year": "2023",
+      "event": "Promoted to Full Stack Developer (Project Engineer III) — delivered 7+ MERN & Angular applications"
+    },
+    {
+      "year": "2023",
+      "event": "Deployed cloud infrastructure on AWS (EC2, S3) and implemented CI/CD pipelines"
+    },
+    {
+      "year": "2024",
+      "event": "Built Data Analytics Platform & Heavy Vehicle Management System with FastAPI and Angular Native"
+    },
+    {
+      "year": "2025",
+      "event": "Joined Taxmann Technologies — leading Angular/React frontend and Node.js/FastAPI backend development"
+    },
+    {
+      "year": "2025",
+      "event": "Implemented Elasticsearch-powered full-text search and scalable microservices architecture"
+    },
+    {
+      "year": "2025",
+      "event": "Worked on Taxmann Platform, CentaxOnline and GST-ExCus at Taxmann"
+    },
+    {
+      "year": "2026",
+      "event": "Built Tantivy Viewer & Manager — a GUI for Tantivy search indexes — and a Tauri desktop version with a team"
+    },
+    {
+      "year": "2026",
+      "event": "Launched testseries.store — merged three exam-prep apps behind central auth, self-hosted on Oracle Cloud with AI-generated mocks"
+    }
   ],
   "education": [
     {
@@ -105,7 +225,13 @@
     }
   ],
   "certifications": [
-    { "title": "Web Development Training", "issuer": "Internshala Training" },
-    { "title": "Web Development Course", "issuer": "Technophilia Summer Training" }
+    {
+      "title": "Web Development Training",
+      "issuer": "Internshala Training"
+    },
+    {
+      "title": "Web Development Course",
+      "issuer": "Technophilia Summer Training"
+    }
   ]
 }

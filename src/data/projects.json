@@ -1,64 +1,99 @@
 [
   {
-    "id": 1,
-    "slug": "task-management-application",
-    "title": "Task Management Application",
-    "shortDescription": "Full-stack task management platform with real-time tracking, role-based access control, and interactive productivity dashboards.",
-    "fullDescription": "A comprehensive full-stack task management platform built with React, Node.js, Express, and MongoDB. Enables real-time task tracking and team collaboration. Features role-based access control (RBAC) for multi-user workflows and interactive dashboards powered by Chart.js for visualizing team productivity, task completion rates, and workload distribution.",
-    "category": ["Full Stack", "Productivity", "SaaS"],
-    "techStack": ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Chart.js", "JWT"],
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "https://testseries.store",
+    "slug": "testseries-store",
+    "title": "testseries.store — Exam Prep Platform",
+    "shortDescription": "UPSC / BPSC / state PCS prep platform that merges a test series, a current-affairs app and a study app behind one login.",
+    "fullDescription": "testseries.store unifies three exam-prep products — a UPSC/BPSC test series, the Patrika current-affairs app and a study app — under one domain with central authentication. Frontend and backend run as separate services on a self-hosted Oracle Cloud VM with MariaDB and MongoDB, a centralized CMS admin manages all three sites, and AI generates daily mini mocks and weekly full-length papers in each exam's pattern.",
+    "category": [
+      "Full Stack",
+      "EdTech",
+      "AI"
+    ],
+    "techStack": [
+      "React",
+      "Node.js",
+      "FastAPI",
+      "MariaDB",
+      "MongoDB",
+      "Oracle Cloud",
+      "Nginx",
+      "Cerebras",
+      "Groq",
+      "Gemini"
+    ],
     "features": [
-      "Real-time task tracking and team collaboration",
-      "Role-based access control (RBAC) for multi-user workflows",
-      "Secure REST APIs with JWT authentication",
-      "Interactive productivity dashboards with Chart.js",
-      "Task completion rate and workload distribution analytics"
+      "Central auth across three merged apps",
+      "AI-generated daily mini mocks and weekly full-length papers",
+      "Centralized CMS admin for users, plans and content",
+      "AI with automatic Cerebras → Gemini/Groq fallback",
+      "Dev → staging → prod release flow on one VM"
     ],
     "status": "In Progress",
-    "role": "Full Stack Developer",
     "teamSize": "Solo",
-    "timeline": "Jan 2025 – Present",
+    "timeline": "2026 – Present",
     "challenges": [
-      "Designing a flexible RBAC system that scales across multiple team structures",
-      "Building performant real-time dashboards with complex aggregations"
+      "Merging three codebases and user bases into one auth system",
+      "Migrating live production data off Railway onto a self-hosted Oracle VM"
     ],
-    "futureImprovements": ["WebSocket real-time notifications", "Gantt chart view", "Mobile app"],
+    "futureImprovements": [
+      "Auto-posting reels and videos",
+      "Daily UPSC/PCS news ingestion"
+    ],
     "github": "https://github.com/prafulk9155",
-    "liveDemo": "https://prafulstack.netlify.app",
-    "thumbnail": "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": ["https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    "thumbnail": "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
     "featured": true,
+    "id": 13,
     "order": 1
   },
   {
-    "id": 2,
-    "slug": "dynamic-portfolio",
-    "title": "Dynamic Portfolio",
-    "shortDescription": "A fully dynamic developer portfolio where all content is driven from JSON data files — no hardcoding required.",
-    "fullDescription": "A modern, fully dynamic portfolio website where all profile, experience, skills, and project data is loaded from JSON configuration files. Built with React, TypeScript, and Tailwind CSS. Features dark/light theme switching, smooth Framer Motion animations, responsive layouts, and a clean project showcase with filtering. Deployed on Netlify.",
-    "category": ["Full Stack", "Frontend", "Open Source"],
-    "techStack": ["React", "TypeScript", "Tailwind CSS", "Vite", "Framer Motion"],
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "slug": "tantivy-viewer-manager",
+    "title": "Tantivy Viewer & Manager",
+    "shortDescription": "Full-stack GUI for exploring and managing Tantivy search indexes, inspired by Elasticvue — now also a Tauri desktop app.",
+    "fullDescription": "A GUI tool for exploring and managing Tantivy search indexes, inspired by Elasticvue. The web client is built with React, TypeScript and Material UI, using Zustand for state, Monaco Editor for queries and Recharts for index stats, backed by a Node.js/Express API with 16 REST endpoints. A newer Tauri desktop version adds dongle-based login and live updates.",
+    "category": [
+      "Full Stack",
+      "Developer Tools",
+      "Search"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Material UI",
+      "Zustand",
+      "Monaco Editor",
+      "Recharts",
+      "Node.js",
+      "Express.js",
+      "Tauri"
+    ],
     "features": [
-      "All data driven from JSON — zero hardcoded content",
-      "Dark/light theme with smooth transitions",
-      "Framer Motion page and component animations",
-      "Projects page with category filtering",
-      "Resume download and social links"
+      "Browse and inspect Tantivy indexes",
+      "Query editor powered by Monaco",
+      "Index stats and charts with Recharts",
+      "16-endpoint REST backend",
+      "Tauri desktop build with dongle login and live update"
     ],
     "status": "In Progress",
-    "role": "Full Stack Developer",
-    "teamSize": "Solo",
-    "timeline": "Aug 2024 – Present",
+    "teamSize": "Team",
+    "timeline": "Jun 2026 – Present",
     "challenges": [
-      "Building a fully data-driven architecture with TypeScript type safety",
-      "Implementing a robust dark/light theme system with CSS variables"
+      "Designing an Elasticvue-like UX for a different search engine",
+      "Packaging as a native desktop app with secure licensing"
     ],
-    "futureImprovements": ["CMS integration", "Blog section", "Analytics dashboard"],
-    "github": "https://github.com/prafulk9155/dynamic_portfolio",
-    "liveDemo": "https://prafulstack.netlify.app",
+    "futureImprovements": [
+      "Index schema editor",
+      "Cluster/multi-index views"
+    ],
+    "github": "https://github.com/prafulk9155",
     "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": ["https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"],
     "featured": true,
+    "id": 14,
     "order": 2
   },
   {
@@ -67,8 +102,19 @@
     "title": "Heavy Vehicle Management System",
     "shortDescription": "Full-stack logistics platform with real-time vehicle tracking, load request management, route optimization, and a mobile app for drivers.",
     "fullDescription": "A complete logistics management platform designed for tracking heavy vehicles in real time. Built with Angular for the web dashboard and Angular Native for mobile, enabling drivers and managers to access tracking and logistics features on the go. The FastAPI backend with MySQL handles transactional data efficiently, while third-party GPS APIs power live location updates.",
-    "category": ["Full Stack", "Logistics", "Mobile"],
-    "techStack": ["Angular", "FastAPI", "MySQL", "Angular Native", "GPS APIs", "Python"],
+    "category": [
+      "Full Stack",
+      "Logistics",
+      "Mobile"
+    ],
+    "techStack": [
+      "Angular",
+      "FastAPI",
+      "MySQL",
+      "Angular Native",
+      "GPS APIs",
+      "Python"
+    ],
     "features": [
       "Real-time vehicle tracking via GPS APIs",
       "Load request management and route optimization",
@@ -84,13 +130,114 @@
       "Integrating third-party GPS APIs for reliable real-time tracking",
       "Building a performant mobile app with Angular Native"
     ],
-    "futureImprovements": ["AI-powered route optimization", "Fuel consumption analytics"],
+    "futureImprovements": [
+      "AI-powered route optimization",
+      "Fuel consumption analytics"
+    ],
     "github": "https://github.com/prafulk9155",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": ["https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    "screenshots": [
+      "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
     "featured": true,
     "order": 3
+  },
+  {
+    "id": 1,
+    "slug": "task-management-application",
+    "title": "Task Management Application",
+    "shortDescription": "Full-stack task management platform with real-time tracking, role-based access control, and interactive productivity dashboards.",
+    "fullDescription": "A comprehensive full-stack task management platform built with React, Node.js, Express, and MongoDB. Enables real-time task tracking and team collaboration. Features role-based access control (RBAC) for multi-user workflows and interactive dashboards powered by Chart.js for visualizing team productivity, task completion rates, and workload distribution.",
+    "category": [
+      "Full Stack",
+      "Productivity",
+      "SaaS"
+    ],
+    "techStack": [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "Chart.js",
+      "JWT"
+    ],
+    "features": [
+      "Real-time task tracking and team collaboration",
+      "Role-based access control (RBAC) for multi-user workflows",
+      "Secure REST APIs with JWT authentication",
+      "Interactive productivity dashboards with Chart.js",
+      "Task completion rate and workload distribution analytics"
+    ],
+    "status": "In Progress",
+    "role": "Full Stack Developer",
+    "teamSize": "Solo",
+    "timeline": "Jan 2025 – Present",
+    "challenges": [
+      "Designing a flexible RBAC system that scales across multiple team structures",
+      "Building performant real-time dashboards with complex aggregations"
+    ],
+    "futureImprovements": [
+      "WebSocket real-time notifications",
+      "Gantt chart view",
+      "Mobile app"
+    ],
+    "github": "https://github.com/prafulk9155",
+    "liveDemo": "https://prafulstack.netlify.app",
+    "thumbnail": "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "screenshots": [
+      "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "featured": true,
+    "order": 4
+  },
+  {
+    "id": 2,
+    "slug": "dynamic-portfolio",
+    "title": "Dynamic Portfolio",
+    "shortDescription": "A fully dynamic developer portfolio where all content is driven from JSON data files — no hardcoding required.",
+    "fullDescription": "A modern, fully dynamic portfolio website where all profile, experience, skills, and project data is loaded from JSON configuration files. Built with React, TypeScript, and Tailwind CSS. Features dark/light theme switching, smooth Framer Motion animations, responsive layouts, and a clean project showcase with filtering. Deployed on Netlify.",
+    "category": [
+      "Full Stack",
+      "Frontend",
+      "Open Source"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "Framer Motion"
+    ],
+    "features": [
+      "All data driven from JSON — zero hardcoded content",
+      "Dark/light theme with smooth transitions",
+      "Framer Motion page and component animations",
+      "Projects page with category filtering",
+      "Resume download and social links"
+    ],
+    "status": "In Progress",
+    "role": "Full Stack Developer",
+    "teamSize": "Solo",
+    "timeline": "Aug 2024 – Present",
+    "challenges": [
+      "Building a fully data-driven architecture with TypeScript type safety",
+      "Implementing a robust dark/light theme system with CSS variables"
+    ],
+    "futureImprovements": [
+      "CMS integration",
+      "Blog section",
+      "Analytics dashboard"
+    ],
+    "github": "https://github.com/prafulk9155/dynamic_portfolio",
+    "liveDemo": "https://prafulstack.netlify.app",
+    "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "screenshots": [
+      "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "featured": false,
+    "order": 5
   },
   {
     "id": 4,
@@ -98,8 +245,21 @@
     "title": "Data Analytics & Visualization Platform",
     "shortDescription": "Full-stack analytics platform with interactive public dashboards, real-time charts, custom filters, and automated CI/CD deployment.",
     "fullDescription": "A comprehensive data analytics and visualization platform built with Angular and FastAPI. Features an interactive public dashboard with real-time charts built using ApexCharts, Chart.js, and ECharts. Organizations can securely input data which is instantly reflected on the public visualization dashboard. Deployed on Apache with automated CI/CD pipelines.",
-    "category": ["Full Stack", "Analytics", "Data Visualization"],
-    "techStack": ["Angular", "FastAPI", "MySQL", "ApexCharts", "Chart.js", "ECharts", "Apache", "CI/CD"],
+    "category": [
+      "Full Stack",
+      "Analytics",
+      "Data Visualization"
+    ],
+    "techStack": [
+      "Angular",
+      "FastAPI",
+      "MySQL",
+      "ApexCharts",
+      "Chart.js",
+      "ECharts",
+      "Apache",
+      "CI/CD"
+    ],
     "features": [
       "Interactive public dashboard with real-time charts",
       "Custom filters and data export capabilities",
@@ -115,13 +275,18 @@
       "Ensuring real-time data sync between input forms and public dashboards",
       "Setting up zero-downtime CI/CD deployments on Apache"
     ],
-    "futureImprovements": ["Predictive analytics with ML models", "Scheduled data reports"],
+    "futureImprovements": [
+      "Predictive analytics with ML models",
+      "Scheduled data reports"
+    ],
     "github": "https://github.com/prafulk9155",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": ["https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"],
-    "featured": true,
-    "order": 4
+    "screenshots": [
+      "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "featured": false,
+    "order": 6
   },
   {
     "id": 5,
@@ -129,8 +294,20 @@
     "title": "Full-Stack Blog Platform",
     "shortDescription": "Complete blogging platform with a React/JavaScript frontend and Node.js/Express backend, deployed on Vercel.",
     "fullDescription": "A full-stack blogging application split into a dedicated frontend and backend. The backend (blogging-backend) is a RESTful API built with Node.js and Express, deployed on Vercel. The frontend (blog-frontend) is a JavaScript React app with full CRUD capabilities for blog posts, user authentication, and a clean reading experience.",
-    "category": ["Full Stack", "Blog", "MERN Stack"],
-    "techStack": ["React", "Node.js", "Express.js", "JavaScript", "MongoDB", "REST API", "Vercel"],
+    "category": [
+      "Full Stack",
+      "Blog",
+      "MERN Stack"
+    ],
+    "techStack": [
+      "React",
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "MongoDB",
+      "REST API",
+      "Vercel"
+    ],
     "features": [
       "Full CRUD blog post management",
       "RESTful API backend with Express.js",
@@ -146,13 +323,19 @@
       "Structuring a clean separation between frontend and backend repos",
       "Handling auth tokens securely across deployed services"
     ],
-    "futureImprovements": ["Rich text editor", "Comment system", "Newsletter subscription"],
+    "futureImprovements": [
+      "Rich text editor",
+      "Comment system",
+      "Newsletter subscription"
+    ],
     "github": "https://github.com/prafulk9155/blogging-backend",
     "liveDemo": "https://blog-app-backend-coral.vercel.app",
     "thumbnail": "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": ["https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    "screenshots": [
+      "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
     "featured": false,
-    "order": 5
+    "order": 7
   },
   {
     "id": 6,
@@ -160,8 +343,18 @@
     "title": "Chat App — Real-Time Collaboration",
     "shortDescription": "Real-time chat application for team collaboration built with JavaScript and WebSocket technology.",
     "fullDescription": "A real-time chat application built for team collaboration. Supports live messaging, multiple chat rooms, and user presence indicators. Built with JavaScript on both frontend and backend, leveraging WebSocket for low-latency bidirectional communication.",
-    "category": ["Full Stack", "Real-Time", "Communication"],
-    "techStack": ["JavaScript", "Node.js", "WebSocket", "HTML5", "CSS3"],
+    "category": [
+      "Full Stack",
+      "Real-Time",
+      "Communication"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Node.js",
+      "WebSocket",
+      "HTML5",
+      "CSS3"
+    ],
     "features": [
       "Real-time messaging with WebSocket",
       "Multiple chat rooms/channels",
@@ -177,13 +370,17 @@
       "Managing WebSocket connections at scale",
       "Ensuring message ordering and delivery guarantees"
     ],
-    "futureImprovements": ["File sharing", "End-to-end encryption", "Video calls"],
+    "futureImprovements": [
+      "File sharing",
+      "End-to-end encryption",
+      "Video calls"
+    ],
     "github": "https://github.com/prafulk9155/chat-app",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 6
+    "order": 8
   },
   {
     "id": 7,
@@ -191,8 +388,19 @@
     "title": "Car Rental Application",
     "shortDescription": "Full-featured car rental web application for customers to browse, book, and manage vehicle rentals.",
     "fullDescription": "A full-featured car rental platform built with JavaScript, allowing customers to browse available vehicles, make bookings, and manage their rentals. Includes an admin panel for fleet management, booking confirmations, and customer records. One of Praful's starred repositories on GitHub.",
-    "category": ["Full Stack", "E-Commerce", "JavaScript"],
-    "techStack": ["JavaScript", "Node.js", "Express.js", "HTML5", "CSS3", "MongoDB"],
+    "category": [
+      "Full Stack",
+      "E-Commerce",
+      "JavaScript"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "HTML5",
+      "CSS3",
+      "MongoDB"
+    ],
     "features": [
       "Vehicle browsing with search and filters",
       "Booking and reservation management",
@@ -208,13 +416,17 @@
       "Building availability logic to prevent double bookings",
       "Managing large vehicle image assets efficiently"
     ],
-    "futureImprovements": ["Payment gateway integration", "GPS tracking", "Mobile app"],
+    "futureImprovements": [
+      "Payment gateway integration",
+      "GPS tracking",
+      "Mobile app"
+    ],
     "github": "https://github.com/prafulk9155/car_rental_app",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/164634/pexels-photo-164634.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 7
+    "order": 9
   },
   {
     "id": 8,
@@ -222,8 +434,17 @@
     "title": "SEO Blog Generator API",
     "shortDescription": "Python API for generating SEO-optimized blog topics and full blog content using AI.",
     "fullDescription": "A Python-based API for generating SEO-optimized content. The system includes a topic generation service and a full blog generation service, making it easy to produce high-quality, search-engine-friendly articles at scale. Built with Python and FastAPI.",
-    "category": ["Backend", "AI", "Python"],
-    "techStack": ["Python", "FastAPI", "REST API", "AI/LLM"],
+    "category": [
+      "Backend",
+      "AI",
+      "Python"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "REST API",
+      "AI/LLM"
+    ],
     "features": [
       "SEO topic generation from keywords",
       "Full blog post generation with AI",
@@ -239,13 +460,17 @@
       "Prompt engineering for consistent SEO-quality output",
       "Rate limiting and API cost management"
     ],
-    "futureImprovements": ["Web dashboard for non-technical users", "Batch generation", "Keyword analysis"],
+    "futureImprovements": [
+      "Web dashboard for non-technical users",
+      "Batch generation",
+      "Keyword analysis"
+    ],
     "github": "https://github.com/prafulk9155/seo-api",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 8
+    "order": 10
   },
   {
     "id": 9,
@@ -253,8 +478,17 @@
     "title": "Feedback Collection App",
     "shortDescription": "TypeScript-based full-stack feedback collection application for gathering and managing user responses.",
     "fullDescription": "A full-stack feedback collection application built with TypeScript. Allows organisations to create feedback forms, collect responses from users, and review aggregated results. Clean UI with form validation and a backend API for persistent storage.",
-    "category": ["Full Stack", "SaaS", "TypeScript"],
-    "techStack": ["TypeScript", "React", "Node.js", "REST API"],
+    "category": [
+      "Full Stack",
+      "SaaS",
+      "TypeScript"
+    ],
+    "techStack": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "REST API"
+    ],
     "features": [
       "Custom feedback form builder",
       "Response collection and storage",
@@ -270,13 +504,17 @@
       "Building a flexible form schema that supports multiple question types",
       "Ensuring data integrity in response submissions"
     ],
-    "futureImprovements": ["Analytics charts", "Export to CSV", "Email notifications"],
+    "futureImprovements": [
+      "Analytics charts",
+      "Export to CSV",
+      "Email notifications"
+    ],
     "github": "https://github.com/prafulk9155/feedback-collection-app",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 9
+    "order": 11
   },
   {
     "id": 10,
@@ -284,8 +522,16 @@
     "title": "Chatbot UI",
     "shortDescription": "A clean, responsive chatbot interface built with HTML and CSS — ready to integrate with any backend AI service.",
     "fullDescription": "A polished chatbot UI built with HTML and CSS, designed to be easily integrated with any backend AI or NLP service. Features a smooth chat bubble interface, typing indicators, and a mobile-friendly layout. Useful as a starter template for AI assistants or customer support bots.",
-    "category": ["Frontend", "AI", "UI Component"],
-    "techStack": ["HTML5", "CSS3", "JavaScript"],
+    "category": [
+      "Frontend",
+      "AI",
+      "UI Component"
+    ],
+    "techStack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
     "features": [
       "Clean chat bubble interface",
       "Typing indicator animation",
@@ -301,13 +547,17 @@
       "Creating smooth CSS animations for a natural chat feel",
       "Ensuring accessibility compliance in the chat interface"
     ],
-    "futureImprovements": ["Voice input", "File attachment support", "Multi-language support"],
+    "futureImprovements": [
+      "Voice input",
+      "File attachment support",
+      "Multi-language support"
+    ],
     "github": "https://github.com/prafulk9155/chatbot_ui",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/8294554/pexels-photo-8294554.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 10
+    "order": 12
   },
   {
     "id": 11,
@@ -315,8 +565,18 @@
     "title": "CRM API",
     "shortDescription": "A RESTful CRM (Customer Relationship Management) API built with Node.js and Express for managing contacts and interactions.",
     "fullDescription": "A RESTful API for a Customer Relationship Management system, built with JavaScript, Node.js, and Express. Supports full CRUD operations for contacts, companies, and interaction records. Designed to be a backend foundation for CRM frontends or integrations.",
-    "category": ["Backend", "API", "JavaScript"],
-    "techStack": ["JavaScript", "Node.js", "Express.js", "REST API", "MongoDB"],
+    "category": [
+      "Backend",
+      "API",
+      "JavaScript"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "MongoDB"
+    ],
     "features": [
       "Full CRUD for contacts, companies, and interactions",
       "RESTful API design with proper HTTP methods",
@@ -332,13 +592,17 @@
       "Designing a flexible data model for different CRM use cases",
       "Implementing clean separation between routes, controllers, and models"
     ],
-    "futureImprovements": ["Frontend dashboard", "Email integration", "Activity timeline"],
+    "futureImprovements": [
+      "Frontend dashboard",
+      "Email integration",
+      "Activity timeline"
+    ],
     "github": "https://github.com/prafulk9155/CRM_API",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 11
+    "order": 13
   },
   {
     "id": 12,
@@ -346,8 +610,17 @@
     "title": "Daily Publish Automation",
     "shortDescription": "Python automation script for scheduled daily content publishing workflows.",
     "fullDescription": "A Python automation tool designed to streamline daily content publishing workflows. Handles scheduling, content processing, and automated publishing to target platforms. Built with Python and leverages cron-style scheduling for reliable execution.",
-    "category": ["Backend", "Automation", "Python"],
-    "techStack": ["Python", "Automation", "Scheduling", "REST API"],
+    "category": [
+      "Backend",
+      "Automation",
+      "Python"
+    ],
+    "techStack": [
+      "Python",
+      "Automation",
+      "Scheduling",
+      "REST API"
+    ],
     "features": [
       "Automated daily content publishing",
       "Scheduled execution with cron-style triggers",
@@ -363,12 +636,99 @@
       "Ensuring reliable scheduling without missing publish windows",
       "Handling API rate limits from publishing platforms"
     ],
-    "futureImprovements": ["Web dashboard for configuration", "Multi-platform support", "Analytics"],
+    "futureImprovements": [
+      "Web dashboard for configuration",
+      "Multi-platform support",
+      "Analytics"
+    ],
     "github": "https://github.com/prafulk9155/daily-publish",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 12
+    "order": 14
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "slug": "devtoolsbin",
+    "title": "DevToolsBin",
+    "shortDescription": "Developer-tools website with an interview-prep section and an AI mock interviewer.",
+    "fullDescription": "DevToolsBin is a collection of everyday developer utilities plus an interview-preparation section, including an AI mock interviewer for practicing technical interviews.",
+    "category": [
+      "Frontend",
+      "Developer Tools",
+      "AI"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "LLM APIs"
+    ],
+    "features": [
+      "Everyday developer utilities in one place",
+      "Interview-prep section",
+      "AI mock interviewer"
+    ],
+    "status": "In Progress",
+    "teamSize": "Solo",
+    "timeline": "2026 – Present",
+    "challenges": [
+      "Making AI interview feedback useful rather than generic"
+    ],
+    "futureImprovements": [
+      "More tools",
+      "Saved interview history"
+    ],
+    "github": "https://github.com/prafulk9155/devtoolsbin",
+    "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "featured": false,
+    "id": 15,
+    "order": 15
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [],
+    "liveDemo": "",
+    "slug": "two-of-us",
+    "title": "Two of Us — Couple Life Game",
+    "shortDescription": "Interactive couple-lifestyle web game (home, dates, rides, trips, plans) with 3D scenes, designed from an Indian perspective.",
+    "fullDescription": "A couple-friendly web game where two people build a shared life — home, date nights, rides, trips and plans. Built with Next.js end to end, MongoDB Atlas for data, Three.js 3D scenes and motion UI, deployed on Vercel with a branch + PR workflow.",
+    "category": [
+      "Full Stack",
+      "Game",
+      "3D"
+    ],
+    "techStack": [
+      "Next.js",
+      "React",
+      "Three.js",
+      "Framer Motion",
+      "MongoDB Atlas",
+      "Vercel"
+    ],
+    "features": [
+      "3D scenes with Three.js",
+      "Desi date nights, couple chat and living-together features",
+      "Full-stack Next.js app",
+      "Deployed on Vercel"
+    ],
+    "status": "In Progress",
+    "teamSize": "Solo",
+    "timeline": "2026 – Present",
+    "challenges": [
+      "Keeping 3D scenes smooth on mobile browsers"
+    ],
+    "futureImprovements": [
+      "More mini-games",
+      "Shared memories timeline"
+    ],
+    "github": "https://github.com/prafulk9155/vite-react",
+    "thumbnail": "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "featured": false,
+    "id": 16,
+    "order": 16
   }
 ]
