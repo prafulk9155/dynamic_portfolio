@@ -2,11 +2,11 @@
   {
     "role": "Full Stack Developer",
     "screenshots": [],
-    "liveDemo": "https://testseries.store",
-    "slug": "testseries-store",
-    "title": "testseries.store — Exam Prep Platform",
-    "shortDescription": "UPSC / BPSC / state PCS prep platform that merges a test series, a current-affairs app and a study app behind one login.",
-    "fullDescription": "testseries.store unifies three exam-prep products — a UPSC/BPSC test series, the Patrika current-affairs app and a study app — under one domain with central authentication. Frontend and backend run as separate services on a self-hosted Oracle Cloud VM with MariaDB and MongoDB, a centralized CMS admin manages all three sites, and AI generates daily mini mocks and weekly full-length papers in each exam's pattern.",
+    "liveDemo": "",
+    "slug": "exam-prep-platform",
+    "title": "Exam Prep Platform (UPSC / State PCS)",
+    "shortDescription": "Unified exam-prep platform that merged three separate apps — test series, current affairs and study material — behind one login.",
+    "fullDescription": "Three standalone exam-prep apps (test series, daily current affairs, study material) were merged into one platform with central authentication. Frontend and backend run as separate services on a self-hosted cloud VM with MariaDB and MongoDB, a single CMS admin manages all sections, and AI generates daily mini mocks and weekly full-length papers in each exam's pattern.",
     "category": [
       "Full Stack",
       "EdTech",
@@ -18,36 +18,34 @@
       "FastAPI",
       "MariaDB",
       "MongoDB",
-      "Oracle Cloud",
+      "Redis",
       "Nginx",
+      "Docker",
       "Cerebras",
       "Groq",
-      "Gemini",
-      "MapLibre GL",
-      "Redis"
+      "Gemini"
     ],
     "features": [
       "Central auth across three merged apps",
       "AI-generated daily mini mocks and weekly full-length papers",
-      "Centralized CMS admin for users, plans and content",
-      "AI with automatic Cerebras → Gemini/Groq fallback",
-      "Dev → staging → prod release flow on one VM",
-      "Interactive World / India / State maps (2D, 3D terrain, globe) linked to PYQs and study topics",
-      "React + TypeScript CMS admin for subjects → chapters → topics, plans and coupons"
+      "Centralized CMS admin for users, plans, coupons and content",
+      "AI with automatic multi-provider fallback (Cerebras → Gemini / Groq)",
+      "Dev → staging → prod release flow",
+      "Interactive maps module linked to previous-year questions"
     ],
     "status": "In Progress",
     "teamSize": "Solo",
     "timeline": "2026 – Present",
     "challenges": [
       "Merging three codebases and user bases into one auth system",
-      "Migrating live production data off Railway onto a self-hosted Oracle VM"
+      "Migrating live production data from a paid PaaS to a self-hosted VM with zero data loss"
     ],
     "futureImprovements": [
       "Auto-posting reels and videos",
       "Daily UPSC/PCS news ingestion"
     ],
     "github": "",
-    "thumbnail": "/thumbs/testseries-store.svg",
+    "thumbnail": "/thumbs/exam-prep-platform.svg",
     "featured": true,
     "id": 13,
     "order": 1
@@ -57,10 +55,10 @@
     "screenshots": [],
     "liveDemo": "",
     "teamSize": "Solo",
-    "slug": "clearframe",
-    "title": "ClearFrame — AI Watermark & Object Remover",
+    "slug": "ai-watermark-remover",
+    "title": "AI Watermark & Object Remover",
     "shortDescription": "Remove watermarks, logos, timestamps and unwanted objects from images and videos in the browser, with a classic or LaMa AI inpainting engine.",
-    "fullDescription": "ClearFrame lets you paint over a mark (or auto-detect it), choose an engine — fast OpenCV Telea or LaMa AI inpainting via ONNX Runtime on CPU/GPU — and download a cleaned result. It handles video as background jobs with progress, anti-flicker temporal smoothing and preserved audio, and refines output with feathered seams, grain re-synthesis and LAB colour matching. Python/FastAPI backend, Dockerised, with tests.",
+    "fullDescription": "Lets you paint over a mark (or auto-detect it), choose an engine — fast OpenCV Telea or LaMa AI inpainting via ONNX Runtime on CPU/GPU — and download a cleaned result. It handles video as background jobs with progress, anti-flicker temporal smoothing and preserved audio, and refines output with feathered seams, grain re-synthesis and LAB colour matching. Python/FastAPI backend, Dockerised, with tests.",
     "category": [
       "AI",
       "Computer Vision",
@@ -95,7 +93,7 @@
       "GPU queue for long videos"
     ],
     "github": "https://github.com/prafulk9155/clearframe",
-    "thumbnail": "/thumbs/clearframe.svg",
+    "thumbnail": "/thumbs/ai-watermark-remover.svg",
     "featured": true,
     "id": 17,
     "order": 2
@@ -105,10 +103,10 @@
     "screenshots": [],
     "liveDemo": "",
     "teamSize": "Solo",
-    "slug": "pulse-messaging",
-    "title": "Pulse — Real-Time Messaging",
+    "slug": "realtime-messaging-app",
+    "title": "Real-Time Messaging App",
     "shortDescription": "1-to-1 real-time chat with a live posts feed: receipts, typing, presence, chat requests, file sharing and hardened auth.",
-    "fullDescription": "Pulse is a real-time messaging app built on Next.js 16 (App Router) with a custom Socket.IO server scaled via Redis. It supports text, emoji, images and documents with reply/edit/delete, sent/delivered/read receipts, typing indicators and presence. New contacts go through chat requests; users can block, report and control discoverability. Accounts use Argon2id hashing, HttpOnly sliding sessions, lockout and rate limits, email verification and an active-sessions list. Files live in Cloudflare R2 behind short-lived signed URLs.",
+    "fullDescription": "A real-time messaging app built on Next.js 16 (App Router) with a custom Socket.IO server scaled via Redis. It supports text, emoji, images and documents with reply/edit/delete, sent/delivered/read receipts, typing indicators and presence. New contacts go through chat requests; users can block, report and control discoverability. Accounts use Argon2id hashing, HttpOnly sliding sessions, lockout and rate limits, email verification and an active-sessions list. Files live in Cloudflare R2 behind short-lived signed URLs.",
     "category": [
       "Full Stack",
       "Real-Time",
@@ -144,7 +142,7 @@
       "Push notifications"
     ],
     "github": "",
-    "thumbnail": "/thumbs/pulse-messaging.svg",
+    "thumbnail": "/thumbs/realtime-messaging-app.svg",
     "featured": true,
     "id": 19,
     "order": 3
@@ -250,10 +248,10 @@
     "screenshots": [],
     "liveDemo": "",
     "teamSize": "Solo",
-    "slug": "server-dashboard",
-    "title": "Server Dashboard",
-    "shortDescription": "Live manager for my Oracle Cloud VM: CPU, RAM, disk, network, per-container stats, live logs and container restart/stop/start.",
-    "fullDescription": "A lightweight live dashboard for my Oracle Cloud API server. A zero-dependency Node 22 agent (~45 MB RAM) runs in Docker behind Caddy, reads host metrics and logs read-only, and talks to the Docker socket; a static UI on Cloudflare Pages streams a snapshot every 2 seconds over NDJSON. Protected with a bearer token and Cloudflare Access.",
+    "slug": "server-monitoring-dashboard",
+    "title": "Server Monitoring Dashboard",
+    "shortDescription": "Live manager for a self-hosted cloud VM: CPU, RAM, disk, network, per-container stats, live logs and container restart/stop/start.",
+    "fullDescription": "A lightweight live dashboard for a self-hosted API server. A zero-dependency Node 22 agent (~45 MB RAM) runs in Docker behind a Caddy reverse proxy, reads host metrics and logs read-only, and talks to the Docker socket; a static UI streams a snapshot every 2 seconds over NDJSON. Protected with a bearer token and an identity-aware access proxy.",
     "category": [
       "DevOps",
       "Monitoring",
@@ -264,8 +262,7 @@
       "Docker",
       "Caddy",
       "Cloudflare Pages",
-      "Cloudflare Access",
-      "Oracle Cloud"
+      "Cloudflare Access"
     ],
     "features": [
       "Host CPU, RAM, swap, disk and network in real time",
@@ -285,7 +282,7 @@
       "Multi-server view"
     ],
     "github": "",
-    "thumbnail": "/thumbs/server-dashboard.svg",
+    "thumbnail": "/thumbs/server-monitoring-dashboard.svg",
     "featured": false,
     "id": 20,
     "order": 6
@@ -328,7 +325,7 @@
       "AI-powered route optimization",
       "Fuel consumption analytics"
     ],
-    "github": "https://github.com/prafulk9155",
+    "github": "",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [
@@ -342,10 +339,10 @@
     "screenshots": [],
     "liveDemo": "",
     "teamSize": "Solo",
-    "slug": "exam-maps",
-    "title": "Exam Maps (testseries.store/maps)",
-    "shortDescription": "Map-learning module for exam prep: World, India and State maps in 2D, 3D terrain and globe, with clickable places, exam facts and PYQs.",
-    "fullDescription": "The maps section of testseries.store. A React + MapLibre GL app shows World, India and State (Bihar first) maps in 2D, 3D terrain and globe views, with clickable places linked to exam facts, previous-year questions and study topics. An Express + MongoDB API shares the platform's login through RS256 JWT verification against the main API's public keys, and premium layers unlock by entitlement.",
+    "slug": "interactive-exam-maps",
+    "title": "Interactive Exam Maps Module",
+    "shortDescription": "Map-learning module for exam prep: world, country and state maps in 2D, 3D terrain and globe views, with clickable places, facts and PYQs.",
+    "fullDescription": "A map-based learning module plugged into an exam-prep platform. A React + MapLibre GL app renders world, country and state maps in 2D, 3D terrain and globe views; places are clickable and link to exam facts, previous-year questions and study topics. An Express + MongoDB API shares the platform's login by verifying RS256 JWTs against the main API's public keys (JWKS), and premium layers unlock by user entitlement.",
     "category": [
       "Full Stack",
       "EdTech",
@@ -377,7 +374,7 @@
       "Map-based quizzes"
     ],
     "github": "",
-    "thumbnail": "/thumbs/exam-maps.svg",
+    "thumbnail": "/thumbs/interactive-exam-maps.svg",
     "featured": false,
     "id": 21,
     "order": 8
@@ -386,10 +383,10 @@
     "role": "Full Stack Developer",
     "screenshots": [],
     "liveDemo": "",
-    "slug": "devtoolsbin",
-    "title": "DevToolsBin",
+    "slug": "developer-tools-suite",
+    "title": "Developer Tools Suite",
     "shortDescription": "20+ browser-based developer tools (JSON, JWT, regex, SQL, CSV charts, API client, QR, diff) plus interview prep with an AI mock interviewer.",
-    "fullDescription": "DevToolsBin bundles everyday developer utilities that run entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
+    "fullDescription": "A web app that bundles everyday developer utilities that run entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
     "category": [
       "Frontend",
       "Developer Tools",
@@ -424,7 +421,7 @@
       "Saved interview history"
     ],
     "github": "",
-    "thumbnail": "/thumbs/devtoolsbin.svg",
+    "thumbnail": "/thumbs/developer-tools-suite.svg",
     "featured": false,
     "id": 15,
     "order": 9
@@ -433,8 +430,8 @@
     "role": "Full Stack Developer",
     "screenshots": [],
     "liveDemo": "",
-    "slug": "two-of-us",
-    "title": "Two of Us — Couple Life Game",
+    "slug": "couple-life-3d-game",
+    "title": "Couple-Life 3D Web Game",
     "shortDescription": "Interactive couple-lifestyle web game (home, dates, rides, trips, plans) with 3D scenes, designed from an Indian perspective.",
     "fullDescription": "A couple-friendly web game where two people build a shared life — home, date nights, rides, trips and plans. Built with Next.js end to end, MongoDB Atlas for data, Three.js 3D scenes and motion UI, deployed on Vercel with a branch + PR workflow.",
     "category": [
@@ -467,7 +464,7 @@
       "Shared memories timeline"
     ],
     "github": "",
-    "thumbnail": "/thumbs/two-of-us.svg",
+    "thumbnail": "/thumbs/couple-life-3d-game.svg",
     "featured": false,
     "id": 16,
     "order": 10
@@ -512,8 +509,8 @@
       "Gantt chart view",
       "Mobile app"
     ],
-    "github": "https://github.com/prafulk9155",
-    "liveDemo": "https://prafulstack.netlify.app",
+    "github": "",
+    "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [
       "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -608,7 +605,7 @@
       "Predictive analytics with ML models",
       "Scheduled data reports"
     ],
-    "github": "https://github.com/prafulk9155",
+    "github": "",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [

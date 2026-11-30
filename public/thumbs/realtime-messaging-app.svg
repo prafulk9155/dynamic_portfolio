@@ -3,6 +3,6 @@
 <pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
 <rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#p)"/>
 <circle cx="690" cy="90" r="150" fill="#fff" fill-opacity=".06"/><circle cx="90" cy="420" r="120" fill="#fff" fill-opacity=".05"/>
-<text x="56" y="150" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" fill="#fff">Pulse</text>
-<text x="58" y="198" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#fff" fill-opacity=".8">Real-time messaging + live feed</text>
+<text x="56" y="150" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" fill="#fff">Real-Time Messaging</text>
+<text x="58" y="198" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" fill="#fff" fill-opacity=".8">Chat · receipts · presence · live feed</text>
 </svg>
