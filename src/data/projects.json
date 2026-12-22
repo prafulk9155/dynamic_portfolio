@@ -637,7 +637,7 @@
     "slug": "dynamic-portfolio",
     "title": "Dynamic Portfolio",
     "shortDescription": "A fully dynamic developer portfolio where all content is driven from JSON data files — no hardcoding required.",
-    "fullDescription": "A modern, fully dynamic portfolio website where all profile, experience, skills, and project data is loaded from JSON configuration files. Built with React, TypeScript, and Tailwind CSS. Features dark/light theme switching, smooth Framer Motion animations, responsive layouts, and a clean project showcase with filtering. Deployed on Netlify.",
+    "fullDescription": "A modern, fully dynamic portfolio website where all profile, experience, skills, and project data is loaded from JSON configuration files. Built with React, TypeScript, and Tailwind CSS. Features dark/light theme switching, smooth Framer Motion animations, responsive layouts, and a clean project showcase with filtering.",
     "category": [
       "Full Stack",
       "Frontend",
@@ -671,7 +671,7 @@
       "Analytics dashboard"
     ],
     "github": "https://github.com/prafulk9155/dynamic_portfolio",
-    "liveDemo": "https://prafulstack.netlify.app",
+    "liveDemo": "https://prafulstack.online",
     "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"

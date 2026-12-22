@@ -6,7 +6,7 @@ import Button from '../components/ui/Button';
 import EmptyState from '../components/ui/EmptyState';
 import ProjectCard from '../components/cards/ProjectCard';
 import projects from '../data/projects.json';
-import { getStatusColor, getCategoryColor } from '../utils/helpers';
+import { getCategoryColor } from '../utils/helpers';
 import { ANIMATION_VARIANTS } from '../utils/constants';
 
 export default function ProjectDetailPage() {
