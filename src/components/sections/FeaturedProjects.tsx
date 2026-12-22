@@ -8,7 +8,7 @@ import projects from '../../data/projects.json';
 import { ANIMATION_VARIANTS } from '../../utils/constants';
 
 export default function FeaturedProjects() {
-  const featured = projects.filter((p) => p.featured).slice(0, 4);
+  const featured = projects.filter((p) => p.featured).slice(0, 6);
 
   return (
     <section className="py-20">
@@ -18,7 +18,7 @@ export default function FeaturedProjects() {
           subtitle="A selection of my best work across different domains"
         />
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((project, i) => (
             <ProjectCard key={project.id} project={project} index={i} />
           ))}

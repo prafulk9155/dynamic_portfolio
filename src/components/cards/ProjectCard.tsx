@@ -33,7 +33,7 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
     >
       {project.featured && (
         <div className="absolute right-3 top-3 z-10">
-          <Badge className="bg-amber-500/20 text-amber-400 border-amber-500/30">Featured</Badge>
+          <Badge className="bg-black/70 text-amber-300 border-amber-500/50">Featured</Badge>
         </div>
       )}
 
@@ -42,7 +42,7 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
           src={project.thumbnail}
           alt={project.title}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+          className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent" />
       </div>

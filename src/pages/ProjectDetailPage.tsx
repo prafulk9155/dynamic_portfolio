@@ -43,13 +43,13 @@ export default function ProjectDetailPage() {
               <img
                 src={project.thumbnail}
                 alt={project.title}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
                 <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <Badge className={getStatusColor(project.status)}>{project.status}</Badge>
-                  {project.featured && <Badge className="bg-amber-500/20 text-amber-400 border-amber-500/30">Featured</Badge>}
+                  <Badge className="bg-black/70 text-white border-white/30">{project.status}</Badge>
+                  {project.featured && <Badge className="bg-black/70 text-amber-300 border-amber-500/50">Featured</Badge>}
                 </div>
                 <h1 className="text-2xl font-bold text-white sm:text-3xl">{project.title}</h1>
               </div>
@@ -112,12 +112,14 @@ export default function ProjectDetailPage() {
                   <h3 className="mb-3 text-lg font-semibold text-slate-200">Screenshots</h3>
                   <div className="grid gap-4 sm:grid-cols-2">
                     {project.screenshots.map((src, i) => (
-                      <img
-                        key={i}
-                        src={src}
-                        alt={`${project.title} screenshot ${i + 1}`}
-                        className="rounded-lg border border-slate-700/50"
-                      />
+                      <a key={i} href={src} target="_blank" rel="noopener noreferrer">
+                        <img
+                          src={src}
+                          alt={`${project.title} screenshot ${i + 1}`}
+                          loading="lazy"
+                          className="rounded-lg border border-slate-700/50 transition-colors hover:border-teal-500/50"
+                        />
+                      </a>
                     ))}
                   </div>
                 </div>

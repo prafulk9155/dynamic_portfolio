@@ -17,7 +17,7 @@ export default function ProjectsPage() {
   const [selectedCategory, setSelectedCategory] = useState('');
   const [selectedTech, setSelectedTech] = useState('');
   const [selectedStatus, setSelectedStatus] = useState('');
-  const [sortBy, setSortBy] = useState('latest');
+  const [sortBy, setSortBy] = useState('featured');
   const [page, setPage] = useState(1);
   const [showFilters, setShowFilters] = useState(false);
 
