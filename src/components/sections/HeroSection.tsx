@@ -47,6 +47,8 @@ export default function HeroSection() {
               {'resumeUrl' in profile && (profile as any).resumeUrl && (
                 <a
                   href={(profile as any).resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   download="Praful_Kumar_Resume.pdf"
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-600/50 bg-slate-800/50 px-5 py-2.5 text-base font-medium text-slate-300 backdrop-blur-sm transition-all hover:border-teal-500/40 hover:bg-slate-700/50 hover:text-teal-400"
                 >
