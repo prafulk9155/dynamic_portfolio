@@ -52,8 +52,64 @@
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
     "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [
+      "/shots/job-assistant-overview.webp",
+      "/shots/job-assistant-critic.webp",
+      "/shots/job-assistant-approval.webp",
+      "/shots/job-assistant-report.webp"
+    ],
+    "slug": "agentic-ai-job-assistant",
+    "title": "Agentic AI Job Assistant",
+    "shortDescription": "AI agent that scores your fit for a job, tailors your resume without inventing skills, and waits for your approval before saving.",
+    "fullDescription": "An agentic AI system that reads a resume and a job description, scores the fit, rewrites resume bullets using only evidence from the real resume, drafts a recruiter email, and pauses for human approval before saving anything. The workflow is a LangGraph state machine with checkpoints in MySQL. The LLM is used only where language understanding is needed; scoring, verification and routing are plain code, which keeps the agent cheap, predictable and testable. It also ships with an MCP server, an evaluation set and per-call tracing.",
+    "category": [
+      "AI",
+      "Full Stack",
+      "Productivity"
+    ],
+    "techStack": [
+      "TypeScript",
+      "Node.js",
+      "LangGraph.js",
+      "Groq",
+      "MySQL",
+      "Zod",
+      "MCP",
+      "Docker",
+      "GitHub Actions"
+    ],
+    "features": [
+      "LangGraph workflow with conditional routing and crash-resume",
+      "Critic loop that rejects invented skills and numbers",
+      "Human approval step: approve, edit or reject",
+      "Skill memory and saved preferences",
+      "Evaluation set with quality gates and LLM-as-judge",
+      "MCP server, so it can be used from Claude Desktop"
+    ],
+    "status": "Completed",
+    "timeline": "Dec 2026",
+    "challenges": [
+      "Stopping the LLM from inventing skills or metrics on a resume",
+      "Pausing a running agent for human approval and resuming it safely"
+    ],
+    "futureImprovements": [
+      "Public live demo"
+    ],
+    "github": "https://github.com/prafulk9155/career-copilot",
+    "thumbnail": "/shots/job-assistant-overview.webp",
+    "featured": true,
+    "id": 24,
+    "order": 2
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [
+      "/shots/object-remover-compare.webp",
+      "/shots/object-remover-select.webp"
+    ],
+    "liveDemo": "https://clearframe-l1n9.onrender.com",
     "teamSize": "Solo",
     "slug": "ai-watermark-remover",
     "title": "AI Watermark & Object Remover",
@@ -93,14 +149,17 @@
       "GPU queue for long videos"
     ],
     "github": "https://github.com/prafulk9155/clearframe",
-    "thumbnail": "/thumbs/ai-watermark-remover.svg",
+    "thumbnail": "/shots/object-remover-compare.webp",
     "featured": true,
     "id": 17,
-    "order": 2
+    "order": 3
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/messaging-chat.webp",
+      "/shots/messaging-feed.webp"
+    ],
     "liveDemo": "",
     "teamSize": "Solo",
     "slug": "realtime-messaging-app",
@@ -141,15 +200,19 @@
       "Group chats",
       "Push notifications"
     ],
-    "github": "",
-    "thumbnail": "/thumbs/realtime-messaging-app.svg",
+    "github": "https://github.com/prafulk9155/share-app",
+    "thumbnail": "/shots/messaging-chat.webp",
     "featured": true,
     "id": 19,
-    "order": 3
+    "order": 4
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/chatbot-widget.webp",
+      "/shots/chatbot-admin.webp",
+      "/shots/chatbot-test.webp"
+    ],
     "liveDemo": "",
     "teamSize": "Solo",
     "slug": "ai-product-chatbot",
@@ -188,16 +251,19 @@
       "Per-product analytics",
       "Optional embeddings for larger knowledge bases"
     ],
-    "github": "",
-    "thumbnail": "/thumbs/ai-product-chatbot.svg",
+    "github": "https://github.com/prafulk9155/ai-chatbot",
+    "thumbnail": "/shots/chatbot-widget.webp",
     "featured": true,
     "id": 18,
-    "order": 4
+    "order": 5
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
-    "liveDemo": "",
+    "screenshots": [
+      "/shots/search-index-search.webp",
+      "/shots/search-index-dashboard.webp"
+    ],
+    "liveDemo": "https://tantivy-index-viewer.vercel.app",
     "slug": "tantivy-viewer-manager",
     "title": "Tantivy Viewer & Manager",
     "shortDescription": "Full-stack GUI for exploring and managing Tantivy search indexes, inspired by Elasticvue — now also a Tauri desktop app.",
@@ -223,7 +289,7 @@
       "Interactive search with a Monaco query editor",
       "Create, update, delete and bulk-edit documents",
       "Export results as JSON or CSV",
-      "Sample 1,000-document mock index for testing",
+      "Live demo: 1,000 sample documents searched in the browser, no install",
       "Tauri desktop build with dongle login and live update"
     ],
     "status": "In Progress",
@@ -238,10 +304,58 @@
       "Cluster/multi-index views"
     ],
     "github": "https://github.com/prafulk9155/tantivy-index-viewer",
-    "thumbnail": "/thumbs/tantivy-viewer-manager.svg",
-    "featured": false,
+    "thumbnail": "/shots/search-index-search.webp",
+    "featured": true,
     "id": 14,
-    "order": 5
+    "order": 6
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [
+      "/shots/ai-memory-home.webp",
+      "/shots/ai-memory-graph.webp",
+      "/shots/ai-memory-report.webp"
+    ],
+    "slug": "ai-coding-memory-app",
+    "title": "AI Coding Memory App",
+    "shortDescription": "Local desktop app that gives AI coding tools one shared memory: saved sessions, project notes, search, graph and work reports.",
+    "fullDescription": "A private, local-first memory for AI coding tools. It saves every Claude Code session as plain markdown and starts new sessions with your profile and the current project note, so nothing is lost when you switch model, laptop or tool. A light desktop app and a command-line tool let you search everything, edit notes, explore a node graph and create work reports with timesheets. It uses only the Python standard library and runs on Windows, macOS and Linux.",
+    "category": [
+      "Developer Tools",
+      "AI",
+      "Productivity"
+    ],
+    "techStack": [
+      "Python",
+      "JavaScript",
+      "HTML / CSS",
+      "Markdown",
+      "Claude Code Hooks"
+    ],
+    "features": [
+      "Saves AI coding sessions automatically",
+      "Full-text search across notes and sessions",
+      "Node graph of projects, notes and sessions",
+      "Work reports and timesheets for any period",
+      "One installer for Windows, macOS and Linux",
+      "No dependencies beyond Python; data stays on your computer"
+    ],
+    "status": "Completed",
+    "timeline": "Dec 2026",
+    "challenges": [
+      "One installer that behaves the same on three operating systems",
+      "Keeping private notes out of the public repository"
+    ],
+    "futureImprovements": [
+      "More AI tools"
+    ],
+    "github": "https://github.com/prafulk9155/claude-brain",
+    "thumbnail": "/shots/ai-memory-home.webp",
+    "featured": false,
+    "id": 25,
+    "order": 7
   },
   {
     "role": "Full Stack Developer",
@@ -285,7 +399,7 @@
     "thumbnail": "/thumbs/server-monitoring-dashboard.svg",
     "featured": false,
     "id": 20,
-    "order": 6
+    "order": 8
   },
   {
     "id": 3,
@@ -332,7 +446,7 @@
       "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 7
+    "order": 9
   },
   {
     "role": "Full Stack Developer",
@@ -377,7 +491,7 @@
     "thumbnail": "/thumbs/interactive-exam-maps.svg",
     "featured": false,
     "id": 21,
-    "order": 8
+    "order": 10
   },
   {
     "role": "Full Stack Developer",
@@ -424,7 +538,7 @@
     "thumbnail": "/thumbs/developer-tools-suite.svg",
     "featured": false,
     "id": 15,
-    "order": 9
+    "order": 11
   },
   {
     "role": "Full Stack Developer",
@@ -467,7 +581,7 @@
     "thumbnail": "/thumbs/couple-life-3d-game.svg",
     "featured": false,
     "id": 16,
-    "order": 10
+    "order": 12
   },
   {
     "id": 1,
@@ -516,14 +630,14 @@
       "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 11
+    "order": 13
   },
   {
     "id": 2,
     "slug": "dynamic-portfolio",
     "title": "Dynamic Portfolio",
     "shortDescription": "A fully dynamic developer portfolio where all content is driven from JSON data files — no hardcoding required.",
-    "fullDescription": "A modern, fully dynamic portfolio website where all profile, experience, skills, and project data is loaded from JSON configuration files. Built with React, TypeScript, and Tailwind CSS. Features dark/light theme switching, smooth Framer Motion animations, responsive layouts, and a clean project showcase with filtering. Deployed on Netlify.",
+    "fullDescription": "A modern, fully dynamic portfolio website where all profile, experience, skills, and project data is loaded from JSON configuration files. Built with React, TypeScript, and Tailwind CSS. Features dark/light theme switching, smooth Framer Motion animations, responsive layouts, and a clean project showcase with filtering.",
     "category": [
       "Full Stack",
       "Frontend",
@@ -557,13 +671,13 @@
       "Analytics dashboard"
     ],
     "github": "https://github.com/prafulk9155/dynamic_portfolio",
-    "liveDemo": "https://prafulstack.netlify.app",
+    "liveDemo": "https://prafulstack.online",
     "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 12
+    "order": 14
   },
   {
     "id": 4,
@@ -612,7 +726,7 @@
       "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 13
+    "order": 15
   },
   {
     "id": 5,
@@ -661,7 +775,7 @@
       "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 14
+    "order": 16
   },
   {
     "id": 8,
@@ -705,7 +819,7 @@
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 15
+    "order": 17
   },
   {
     "id": 9,
@@ -749,7 +863,7 @@
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 16
+    "order": 18
   },
   {
     "id": 11,
@@ -794,7 +908,7 @@
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 17
+    "order": 19
   },
   {
     "id": 12,
@@ -838,7 +952,7 @@
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 18
+    "order": 20
   },
   {
     "role": "Full Stack Developer",
@@ -881,7 +995,7 @@
     "thumbnail": "/thumbs/customer-support-chat.svg",
     "featured": false,
     "id": 22,
-    "order": 19
+    "order": 21
   },
   {
     "role": "Full Stack Developer",
@@ -921,6 +1035,6 @@
     "thumbnail": "/thumbs/task-priority-ai.svg",
     "featured": false,
     "id": 23,
-    "order": 20
+    "order": 22
   }
 ]

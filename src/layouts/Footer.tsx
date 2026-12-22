@@ -82,6 +82,8 @@ export default function Footer() {
               {resumeUrl && (
                 <a
                   href={resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   download="Praful_Kumar_Resume.pdf"
                   className="flex items-center gap-1.5 rounded-lg border border-teal-500/30 bg-teal-500/10 px-3 py-1.5 text-xs font-medium text-teal-500 transition-all hover:bg-teal-500/20"
                 >

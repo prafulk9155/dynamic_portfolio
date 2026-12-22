@@ -101,6 +101,8 @@ export default function Navbar({ theme, toggleTheme }: NavbarProps) {
             {resumeUrl && (
               <a
                 href={resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 download="Praful_Kumar_Resume.pdf"
                 className="hidden items-center gap-1.5 rounded-lg border border-teal-500/40 bg-teal-500/10 px-3.5 py-1.5 text-sm font-medium text-teal-500 transition-all hover:bg-teal-500/20 hover:border-teal-500/60 md:flex"
                 aria-label="Download Resume"
@@ -214,6 +216,8 @@ export default function Navbar({ theme, toggleTheme }: NavbarProps) {
               )}>
                 <a
                   href={resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   download="Praful_Kumar_Resume.pdf"
                   className="flex items-center justify-center gap-2 rounded-lg border border-teal-500/30 bg-teal-500/10 px-3 py-2.5 text-sm font-medium text-teal-500 transition-colors hover:bg-teal-500/20"
                 >
