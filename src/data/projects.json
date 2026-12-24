@@ -105,6 +105,111 @@
   },
   {
     "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "slug": "ai-database-assistant",
+    "title": "AI Database Assistant",
+    "shortDescription": "Ask questions about SQLite, MySQL, PostgreSQL or MongoDB data in plain language and get answers grounded in the live rows.",
+    "fullDescription": "A self-hosted assistant that connects to a database, discovers its tables and answers questions in plain language. It combines live, read-only database lookups with vector search, so counts and records come from the data rather than the model. Sensitive columns are removed before anything reaches the LLM, and requests move from Groq to Gemini to a local Ollama model when a provider fails or hits its limit.",
+    "category": [
+      "AI",
+      "Full Stack",
+      "Developer Tools"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "RAG",
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "SQLite",
+      "Groq",
+      "Gemini",
+      "Ollama",
+      "GitHub Actions"
+    ],
+    "features": [
+      "Four database engines with automatic table discovery",
+      "Hybrid RAG: live lookups plus vector search",
+      "Passwords, keys and tokens removed before the LLM sees data",
+      "Three-step LLM fallback with key rotation",
+      "Personal and team workspaces with invite codes",
+      "Admin analytics for usage, latency and provider share"
+    ],
+    "status": "In Progress",
+    "timeline": "2026 – Present",
+    "challenges": [
+      "Choosing the right tables, so large databases do not flood the prompt",
+      "Fitting prompts into the limits of free LLM tiers"
+    ],
+    "futureImprovements": [
+      "Automatic deployment"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/ai-database-assistant.svg",
+    "featured": true,
+    "id": 26,
+    "order": 3
+  },
+  {
+    "id": 1,
+    "slug": "task-management-application",
+    "title": "Task Management Application",
+    "shortDescription": "Task manager for teams: boards, calendar, time tracking, AI writing help, and tasks that finish when a GitHub PR is merged.",
+    "fullDescription": "A task manager where teams keep projects, tasks and due dates on one board. The home page lays out the next two weeks of work, and each task holds subtasks, comments, images, an estimate and a timer. AI can fix the wording of a task or write its description, and a signed GitHub webhook marks a task done when its pull request is merged. Updates are grouped into one summary email. Pages open from saved data while the free API server wakes up.",
+    "category": [
+      "Full Stack",
+      "Productivity",
+      "AI"
+    ],
+    "techStack": [
+      "React",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "GitHub Webhooks",
+      "AWS Lambda"
+    ],
+    "features": [
+      "Drag-and-drop board, sortable list, calendar and search",
+      "Estimates, timers and time tracking",
+      "AI writing help for task names and descriptions",
+      "Tasks finish when their GitHub pull request is merged",
+      "Summary emails and in-app notifications",
+      "Project access rules enforced by the API",
+      "Light and dark themes"
+    ],
+    "status": "In Progress",
+    "role": "Full Stack Developer",
+    "teamSize": "Solo",
+    "timeline": "Jan 2025 – Present",
+    "challenges": [
+      "Hiding the slow first request of a free server that sleeps",
+      "Keeping live and development data apart on one database server"
+    ],
+    "futureImprovements": [
+      "Daily morning email",
+      "Always-on hosting"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "thumbnail": "/shots/task-manager-board.webp",
+    "screenshots": [
+      "/shots/task-manager-board.webp",
+      "/shots/task-manager-home.webp",
+      "/shots/task-manager-calendar.webp",
+      "/shots/task-manager-task.webp"
+    ],
+    "featured": true,
+    "order": 4
+  },
+  {
+    "role": "Full Stack Developer",
     "screenshots": [
       "/shots/object-remover-compare.webp",
       "/shots/object-remover-select.webp"
@@ -152,109 +257,6 @@
     "thumbnail": "/shots/object-remover-compare.webp",
     "featured": true,
     "id": 17,
-    "order": 3
-  },
-  {
-    "role": "Full Stack Developer",
-    "screenshots": [
-      "/shots/messaging-chat.webp",
-      "/shots/messaging-feed.webp"
-    ],
-    "liveDemo": "",
-    "teamSize": "Solo",
-    "slug": "realtime-messaging-app",
-    "title": "Real-Time Messaging App",
-    "shortDescription": "1-to-1 real-time chat with a live posts feed: receipts, typing, presence, chat requests, file sharing and hardened auth.",
-    "fullDescription": "A real-time messaging app built on Next.js 16 (App Router) with a custom Socket.IO server scaled via Redis. It supports text, emoji, images and documents with reply/edit/delete, sent/delivered/read receipts, typing indicators and presence. New contacts go through chat requests; users can block, report and control discoverability. Accounts use Argon2id hashing, HttpOnly sliding sessions, lockout and rate limits, email verification and an active-sessions list. Files live in Cloudflare R2 behind short-lived signed URLs.",
-    "category": [
-      "Full Stack",
-      "Real-Time",
-      "Social"
-    ],
-    "techStack": [
-      "Next.js",
-      "TypeScript",
-      "Socket.IO",
-      "Redis",
-      "MongoDB",
-      "Cloudflare R2",
-      "TanStack Query",
-      "Argon2",
-      "Vitest"
-    ],
-    "features": [
-      "Read receipts, typing indicators and presence",
-      "Chat requests, blocking and privacy controls",
-      "Live posts feed",
-      "Argon2id auth, lockout, rate limits, session management",
-      "Files on Cloudflare R2 via signed URLs",
-      "Horizontally scalable sockets with Redis adapter"
-    ],
-    "status": "Completed",
-    "timeline": "Oct 2026",
-    "challenges": [
-      "Reliable delivery/read state across multiple socket servers",
-      "Secure file sharing without exposing storage"
-    ],
-    "futureImprovements": [
-      "Group chats",
-      "Push notifications"
-    ],
-    "github": "https://github.com/prafulk9155/share-app",
-    "thumbnail": "/shots/messaging-chat.webp",
-    "featured": true,
-    "id": 19,
-    "order": 4
-  },
-  {
-    "role": "Full Stack Developer",
-    "screenshots": [
-      "/shots/chatbot-widget.webp",
-      "/shots/chatbot-admin.webp",
-      "/shots/chatbot-test.webp"
-    ],
-    "liveDemo": "",
-    "teamSize": "Solo",
-    "slug": "ai-product-chatbot",
-    "title": "AI Product Chatbot",
-    "shortDescription": "One chatbot service for all my products — answers only from each product's knowledge base, with Cerebras → Groq → Gemini fallback.",
-    "fullDescription": "A single self-hosted chatbot service shared by all my products. Each product's FAQs, features, pricing and policies live in MariaDB/MySQL; the bot retrieves the relevant rows with MySQL FULLTEXT search (no vector DB) and answers only from them, streaming word by word. LLM providers are tried in order with automatic fallback on rate limits or errors. Embeds on any site with one script tag, exposes a REST API, and includes an admin page with a test console and a list of unanswered questions. Runs on ~60 MB RAM.",
-    "category": [
-      "AI",
-      "Backend",
-      "SaaS"
-    ],
-    "techStack": [
-      "Node.js",
-      "MariaDB",
-      "MySQL FULLTEXT",
-      "Cerebras",
-      "Groq",
-      "Gemini",
-      "Docker"
-    ],
-    "features": [
-      "Grounded answers from per-product knowledge",
-      "Multi-provider LLM fallback (Cerebras → Groq → Gemini)",
-      "Streaming replies",
-      "One-line embeddable chat widget + REST API",
-      "Admin: knowledge import, test console, unanswered questions",
-      "~60 MB RAM, no vector DB"
-    ],
-    "status": "In Progress",
-    "timeline": "Nov 2026 – Present",
-    "challenges": [
-      "Good retrieval without embeddings or a vector DB",
-      "Never getting stuck when one LLM provider rate-limits"
-    ],
-    "futureImprovements": [
-      "Per-product analytics",
-      "Optional embeddings for larger knowledge bases"
-    ],
-    "github": "https://github.com/prafulk9155/ai-chatbot",
-    "thumbnail": "/shots/chatbot-widget.webp",
-    "featured": true,
-    "id": 18,
     "order": 5
   },
   {
@@ -313,6 +315,331 @@
     "role": "Full Stack Developer",
     "liveDemo": "",
     "teamSize": "Solo",
+    "screenshots": [],
+    "slug": "shared-ai-gateway",
+    "title": "Shared AI Gateway",
+    "shortDescription": "One OpenAI-compatible AI API for all my apps, with per-app keys, daily limits, provider fallback and a usage dashboard.",
+    "fullDescription": "A Cloudflare Worker that gives every app one address for AI. It tries Cloudflare Workers AI first, then Groq, then a self-hosted Ollama model, so an outage or a used-up free limit does not stop a feature. Each app has its own key, daily limit and allowed providers. The dashboard shows requests, failures, time and tokens by page, app and provider, and texts are never stored.",
+    "category": [
+      "AI",
+      "Backend",
+      "Cloud"
+    ],
+    "techStack": [
+      "Cloudflare Workers",
+      "Workers AI",
+      "Groq",
+      "Ollama",
+      "JavaScript"
+    ],
+    "features": [
+      "OpenAI-compatible chat endpoint",
+      "Fallback across three providers",
+      "Key, daily limit and provider list for each app",
+      "Usage dashboard by page, app and provider",
+      "Runs inside free plans, with no stored texts"
+    ],
+    "status": "Completed",
+    "timeline": "Dec 2026",
+    "challenges": [
+      "Staying inside free limits without failing requests",
+      "Protecting a small server from slow local models"
+    ],
+    "futureImprovements": [
+      "More apps on the gateway"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/shared-ai-gateway.svg",
+    "featured": false,
+    "id": 27,
+    "order": 7
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "slug": "human-only-api",
+    "title": "Human-Only API",
+    "shortDescription": "An API that refuses Postman, copied cURL commands and scripts, and needs a fingerprint, face or PIN for every change.",
+    "fullDescription": "A security project that answers one question: can an API accept calls only from a person using its own page? Each request passes up to five checks: origin, a session tied to the device, a signature from a key that cannot be exported, single use within 30 seconds, and passkey approval of that exact change. The page explains each check, runs real attacks against the API, and lists what the design does not stop.",
+    "category": [
+      "Backend",
+      "Security",
+      "Full Stack"
+    ],
+    "techStack": [
+      "Cloudflare Workers",
+      "Cloudflare D1",
+      "WebAuthn / Passkeys",
+      "Web Crypto API",
+      "JavaScript"
+    ],
+    "features": [
+      "Passkey approval tied to one exact change",
+      "Requests signed in the browser, valid once for 30 seconds",
+      "Copied cURL commands refused as replays",
+      "Built-in attack tests",
+      "Known limits documented openly"
+    ],
+    "status": "In Progress",
+    "timeline": "Dec 2026",
+    "challenges": [
+      "Blocking replays without blocking real users",
+      "Being clear about what cannot be prevented"
+    ],
+    "futureImprovements": [
+      "Recovery for a lost passkey"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/human-only-api.svg",
+    "featured": false,
+    "id": 28,
+    "order": 8
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Team",
+    "screenshots": [],
+    "slug": "animal-welfare-platform",
+    "title": "Animal Welfare Platform",
+    "shortDescription": "Adoption, rescue and care platform for India with a website, a mobile app and a rules engine for legal compliance.",
+    "fullDescription": "A platform that connects people with shelters and partners to adopt, rescue and care for dogs. The website and the native mobile app share one FastAPI backend with PostgreSQL, Redis and Celery. Adoption is free and passes through a server-side compliance rules engine. Development and live run as separate environments, and the live deploy script goes back by itself if a release fails.",
+    "category": [
+      "Full Stack",
+      "Mobile",
+      "Social Impact"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Material UI",
+      "React Native",
+      "Expo",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Celery",
+      "Docker",
+      "Cashfree"
+    ],
+    "features": [
+      "Adoption, rescue, and lost-and-found reports",
+      "Server-side compliance rules engine",
+      "Sign-in with rotating tokens, TOTP and passkeys",
+      "Payments for partner plans",
+      "Separate development and live environments with automatic rollback"
+    ],
+    "status": "In Progress",
+    "timeline": "Dec 2026 – Present",
+    "challenges": [
+      "Turning animal welfare law into rules the server can enforce",
+      "Updating a live database without losing the old one"
+    ],
+    "futureImprovements": [
+      "Store release of the mobile app"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/animal-welfare-platform.svg",
+    "featured": false,
+    "id": 31,
+    "order": 9
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [
+      "/shots/chatbot-widget.webp",
+      "/shots/chatbot-admin.webp",
+      "/shots/chatbot-test.webp"
+    ],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "ai-product-chatbot",
+    "title": "AI Product Chatbot",
+    "shortDescription": "One chatbot service for all my products — answers only from each product's knowledge base, with Cerebras → Groq → Gemini fallback.",
+    "fullDescription": "A single self-hosted chatbot service shared by all my products. Each product's FAQs, features, pricing and policies live in MariaDB/MySQL; the bot retrieves the relevant rows with MySQL FULLTEXT search (no vector DB) and answers only from them, streaming word by word. LLM providers are tried in order with automatic fallback on rate limits or errors. Embeds on any site with one script tag, exposes a REST API, and includes an admin page with a test console and a list of unanswered questions. Runs on ~60 MB RAM.",
+    "category": [
+      "AI",
+      "Backend",
+      "SaaS"
+    ],
+    "techStack": [
+      "Node.js",
+      "MariaDB",
+      "MySQL FULLTEXT",
+      "Cerebras",
+      "Groq",
+      "Gemini",
+      "Docker"
+    ],
+    "features": [
+      "Grounded answers from per-product knowledge",
+      "Multi-provider LLM fallback (Cerebras → Groq → Gemini)",
+      "Streaming replies",
+      "One-line embeddable chat widget + REST API",
+      "Admin: knowledge import, test console, unanswered questions",
+      "~60 MB RAM, no vector DB"
+    ],
+    "status": "In Progress",
+    "timeline": "Nov 2026 – Present",
+    "challenges": [
+      "Good retrieval without embeddings or a vector DB",
+      "Never getting stuck when one LLM provider rate-limits"
+    ],
+    "futureImprovements": [
+      "Per-product analytics",
+      "Optional embeddings for larger knowledge bases"
+    ],
+    "github": "https://github.com/prafulk9155/ai-chatbot",
+    "thumbnail": "/shots/chatbot-widget.webp",
+    "featured": false,
+    "id": 18,
+    "order": 10
+  },
+  {
+    "role": "Full Stack Developer",
+    "screenshots": [
+      "/shots/messaging-chat.webp",
+      "/shots/messaging-feed.webp"
+    ],
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "slug": "realtime-messaging-app",
+    "title": "Real-Time Messaging App",
+    "shortDescription": "1-to-1 real-time chat with a live posts feed: receipts, typing, presence, chat requests, file sharing and hardened auth.",
+    "fullDescription": "A real-time messaging app built on Next.js 16 (App Router) with a custom Socket.IO server scaled via Redis. It supports text, emoji, images and documents with reply/edit/delete, sent/delivered/read receipts, typing indicators and presence. New contacts go through chat requests; users can block, report and control discoverability. Accounts use Argon2id hashing, HttpOnly sliding sessions, lockout and rate limits, email verification and an active-sessions list. Files live in Cloudflare R2 behind short-lived signed URLs.",
+    "category": [
+      "Full Stack",
+      "Real-Time",
+      "Social"
+    ],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Socket.IO",
+      "Redis",
+      "MongoDB",
+      "Cloudflare R2",
+      "TanStack Query",
+      "Argon2",
+      "Vitest"
+    ],
+    "features": [
+      "Read receipts, typing indicators and presence",
+      "Chat requests, blocking and privacy controls",
+      "Live posts feed",
+      "Argon2id auth, lockout, rate limits, session management",
+      "Files on Cloudflare R2 via signed URLs",
+      "Horizontally scalable sockets with Redis adapter"
+    ],
+    "status": "Completed",
+    "timeline": "Oct 2026",
+    "challenges": [
+      "Reliable delivery/read state across multiple socket servers",
+      "Secure file sharing without exposing storage"
+    ],
+    "futureImprovements": [
+      "Group chats",
+      "Push notifications"
+    ],
+    "github": "https://github.com/prafulk9155/share-app",
+    "thumbnail": "/shots/messaging-chat.webp",
+    "featured": false,
+    "id": 19,
+    "order": 11
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "slug": "transactional-email-service",
+    "title": "Transactional Email Service",
+    "shortDescription": "One private service that sends email for several apps and domains, with a queue, retries, per-app keys and a live dashboard.",
+    "fullDescription": "Apps send a message over HTTP or through a small Node package, and the service queues it, sends it from the right domain and retries when the mail provider is down. Each project and branch has its own key and can send only from its own addresses. Message text is erased after sending, because emails carry sign-in links and codes. A second version runs on AWS Lambda for apps hosted elsewhere.",
+    "category": [
+      "Backend",
+      "DevOps",
+      "Cloud"
+    ],
+    "techStack": [
+      "Python",
+      "SQLite",
+      "SMTP",
+      "Docker",
+      "Node.js Package",
+      "AWS Lambda",
+      "DynamoDB"
+    ],
+    "features": [
+      "Several domains with separate limits",
+      "Queue with timed retries",
+      "Idempotency keys, so nothing is sent twice",
+      "Separate keys for development and live",
+      "Dashboard with masked addresses"
+    ],
+    "status": "Completed",
+    "timeline": "Dec 2026",
+    "challenges": [
+      "Never sending the same email twice",
+      "Handling sign-in codes without keeping them"
+    ],
+    "futureImprovements": [
+      "More domains"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/transactional-email-service.svg",
+    "featured": false,
+    "id": 29,
+    "order": 12
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "slug": "serverless-uptime-backups",
+    "title": "Serverless Uptime Monitor & Backups",
+    "shortDescription": "AWS Lambda checks my sites every 5 minutes, emails on failures, and verifies that nightly database backups arrived.",
+    "fullDescription": "Two small AWS stacks that watch over a self-hosted server from outside it. The monitor emails after two failed checks in a row and again on recovery. For backups, the server asks Lambda for a one-time upload link, S3 keeps each file for 30 days, and a daily check confirms that a new, complete backup arrived. The server holds no AWS key and cannot read or delete old backups.",
+    "category": [
+      "DevOps",
+      "Cloud",
+      "Monitoring"
+    ],
+    "techStack": [
+      "AWS Lambda",
+      "Amazon S3",
+      "DynamoDB",
+      "CloudFormation",
+      "Python"
+    ],
+    "features": [
+      "Checks every 5 minutes with failure and recovery emails",
+      "One-time upload links, so no AWS key is stored on the server",
+      "Daily check for missing or incomplete backups",
+      "Infrastructure defined as code"
+    ],
+    "status": "In Progress",
+    "timeline": "Dec 2026",
+    "challenges": [
+      "Avoiding false alarms from one failed check",
+      "Keeping backups safe even if the server is compromised"
+    ],
+    "futureImprovements": [
+      "Scheduled restore tests"
+    ],
+    "github": "",
+    "thumbnail": "/thumbs/serverless-uptime-backups.svg",
+    "featured": false,
+    "id": 30,
+    "order": 13
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
     "screenshots": [
       "/shots/ai-memory-home.webp",
       "/shots/ai-memory-graph.webp",
@@ -355,7 +682,7 @@
     "thumbnail": "/shots/ai-memory-home.webp",
     "featured": false,
     "id": 25,
-    "order": 7
+    "order": 14
   },
   {
     "role": "Full Stack Developer",
@@ -399,7 +726,7 @@
     "thumbnail": "/thumbs/server-monitoring-dashboard.svg",
     "featured": false,
     "id": 20,
-    "order": 8
+    "order": 15
   },
   {
     "id": 3,
@@ -446,7 +773,7 @@
       "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 9
+    "order": 16
   },
   {
     "role": "Full Stack Developer",
@@ -491,7 +818,7 @@
     "thumbnail": "/thumbs/interactive-exam-maps.svg",
     "featured": false,
     "id": 21,
-    "order": 10
+    "order": 17
   },
   {
     "role": "Full Stack Developer",
@@ -538,7 +865,7 @@
     "thumbnail": "/thumbs/developer-tools-suite.svg",
     "featured": false,
     "id": 15,
-    "order": 11
+    "order": 18
   },
   {
     "role": "Full Stack Developer",
@@ -581,56 +908,7 @@
     "thumbnail": "/thumbs/couple-life-3d-game.svg",
     "featured": false,
     "id": 16,
-    "order": 12
-  },
-  {
-    "id": 1,
-    "slug": "task-management-application",
-    "title": "Task Management Application",
-    "shortDescription": "Full-stack task management platform with real-time tracking, role-based access control, and interactive productivity dashboards.",
-    "fullDescription": "A comprehensive full-stack task management platform built with React, Node.js, Express, and MongoDB. Enables real-time task tracking and team collaboration. Features role-based access control (RBAC) for multi-user workflows and interactive dashboards powered by Chart.js for visualizing team productivity, task completion rates, and workload distribution.",
-    "category": [
-      "Full Stack",
-      "Productivity",
-      "SaaS"
-    ],
-    "techStack": [
-      "React",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Tailwind CSS",
-      "Chart.js",
-      "JWT"
-    ],
-    "features": [
-      "Real-time task tracking and team collaboration",
-      "Role-based access control (RBAC) for multi-user workflows",
-      "Secure REST APIs with JWT authentication",
-      "Interactive productivity dashboards with Chart.js",
-      "Task completion rate and workload distribution analytics"
-    ],
-    "status": "In Progress",
-    "role": "Full Stack Developer",
-    "teamSize": "Solo",
-    "timeline": "Jan 2025 – Present",
-    "challenges": [
-      "Designing a flexible RBAC system that scales across multiple team structures",
-      "Building performant real-time dashboards with complex aggregations"
-    ],
-    "futureImprovements": [
-      "WebSocket real-time notifications",
-      "Gantt chart view",
-      "Mobile app"
-    ],
-    "github": "",
-    "liveDemo": "",
-    "thumbnail": "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/3785704/pexels-photo-3785704.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
-    "featured": false,
-    "order": 13
+    "order": 19
   },
   {
     "id": 2,
@@ -677,7 +955,7 @@
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 14
+    "order": 20
   },
   {
     "id": 4,
@@ -726,7 +1004,7 @@
       "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 15
+    "order": 21
   },
   {
     "id": 5,
@@ -768,14 +1046,14 @@
       "Comment system",
       "Newsletter subscription"
     ],
-    "github": "https://github.com/prafulk9155/blogging-backend",
+    "github": "https://github.com/praful-hobbies/blogging-backend",
     "liveDemo": "https://blog-app-backend-coral.vercel.app",
     "thumbnail": "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [
       "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 16
+    "order": 22
   },
   {
     "id": 8,
@@ -814,12 +1092,12 @@
       "Batch generation",
       "Keyword analysis"
     ],
-    "github": "https://github.com/prafulk9155/seo-api",
+    "github": "https://github.com/praful-hobbies/seo-api",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 17
+    "order": 23
   },
   {
     "id": 9,
@@ -858,12 +1136,12 @@
       "Export to CSV",
       "Email notifications"
     ],
-    "github": "https://github.com/prafulk9155/feedback-collection-app",
+    "github": "https://github.com/praful-hobbies/feedback-collection-app",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 18
+    "order": 24
   },
   {
     "id": 11,
@@ -903,12 +1181,12 @@
       "Email integration",
       "Activity timeline"
     ],
-    "github": "https://github.com/prafulk9155/CRM_API",
+    "github": "https://github.com/praful-hobbies/CRM_API",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 19
+    "order": 25
   },
   {
     "id": 12,
@@ -952,7 +1230,7 @@
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 20
+    "order": 26
   },
   {
     "role": "Full Stack Developer",
@@ -995,7 +1273,7 @@
     "thumbnail": "/thumbs/customer-support-chat.svg",
     "featured": false,
     "id": 22,
-    "order": 21
+    "order": 27
   },
   {
     "role": "Full Stack Developer",
@@ -1035,6 +1313,6 @@
     "thumbnail": "/thumbs/task-priority-ai.svg",
     "featured": false,
     "id": 23,
-    "order": 22
+    "order": 28
   }
 ]

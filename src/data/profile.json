@@ -2,7 +2,7 @@
   "name": "Praful Kumar",
   "title": "Full Stack Engineer | React | Angular | Node.js | Python | AI/LLM Apps",
   "tagline": "Building scalable web applications that solve real-world problems",
-  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), integrate LLMs (Cerebras, Groq, Gemini, Ollama) into real products, and self-host my own stack on cloud VMs with Docker, Nginx and staged dev → staging → prod releases.",
+  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), build AI agents, RAG assistants and multi-provider LLM gateways, and run my own stack on cloud VMs, AWS and Cloudflare with Docker and staged dev → staging → prod releases.",
   "location": "New Delhi, India",
   "email": "Prafulk9155@gmail.com",
   "phone": "+91 8340735961",
@@ -40,7 +40,8 @@
         "Bootstrap",
         "MapLibre GL",
         "TanStack Query",
-        "shadcn/ui"
+        "shadcn/ui",
+        "Redux Toolkit"
       ]
     },
     {
@@ -61,7 +62,10 @@
         "Socket.IO",
         "Redis",
         "BullMQ",
-        "Argon2 / Secure Sessions"
+        "Argon2 / Secure Sessions",
+        "Celery",
+        "GitHub Webhooks",
+        "WebAuthn / Passkeys"
       ]
     },
     {
@@ -80,7 +84,12 @@
         "Prompt Engineering",
         "Mistral",
         "ONNX Runtime",
-        "OpenCV / Inpainting"
+        "OpenCV / Inpainting",
+        "AI Agents (LangGraph)",
+        "MCP",
+        "RAG",
+        "Cloudflare Workers AI",
+        "LLM Gateway & Usage Limits"
       ]
     },
     {
@@ -96,7 +105,11 @@
         "Tantivy",
         "Query Optimization",
         "Indexing",
-        "Data Modeling"
+        "Data Modeling",
+        "PostgreSQL",
+        "SQLite",
+        "DynamoDB",
+        "Cloudflare D1"
       ]
     },
     {
@@ -116,11 +129,15 @@
         "Netlify",
         "Secrets Mgmt (SOPS / age)",
         "Caddy",
-        "Cloudflare R2 / Access"
+        "Cloudflare R2 / Access",
+        "Cloudflare Workers",
+        "AWS CloudFormation",
+        "GitHub Actions",
+        "Uptime Monitoring & Backups"
       ]
     },
     {
-      "category": "Desktop, Data Viz & Tools",
+      "category": "Desktop, Mobile, Data Viz & Tools",
       "icon": "wrench",
       "items": [
         "Tauri (Desktop Apps)",
@@ -133,7 +150,8 @@
         "Postman",
         "VS Code",
         "AI Coding Agents (Claude, Antigravity)",
-        "Vitest / Pytest"
+        "Vitest / Pytest",
+        "React Native / Expo"
       ]
     }
   ],
@@ -174,7 +192,7 @@
     {
       "title": "AI Integration",
       "icon": "brain",
-      "description": "Adding LLM features to real products — chatbots over your own data, AI-generated content, and multi-provider fallback (Cerebras, Groq, Gemini, Ollama)"
+      "description": "Adding LLM features to real products — AI agents, chatbots over your own data, and multi-provider fallback with usage limits (Cerebras, Groq, Gemini, Workers AI, Ollama)"
     },
     {
       "title": "Cloud & Self-Hosting",
@@ -227,6 +245,14 @@
     {
       "year": "2026",
       "event": "Launched a unified exam-prep platform — merged three apps behind central auth, self-hosted, with AI-generated mocks"
+    },
+    {
+      "year": "2026",
+      "event": "Built an agentic AI job assistant with LangGraph and a plain-language assistant for four database engines"
+    },
+    {
+      "year": "2026",
+      "event": "Built shared services for all my apps: AI gateway, email service, and serverless uptime and backup checks on AWS"
     }
   ],
   "education": [
