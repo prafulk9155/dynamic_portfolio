@@ -1,11 +1,3 @@
-export const SITE_CONFIG = {
-  name: 'Alex Chen',
-  title: 'Portfolio | Alex Chen',
-  description: 'Full Stack Developer & AI Engineer - Building intelligent software that solves real problems',
-  url: 'https://alexchen.dev',
-  ogImage: 'https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200',
-};
-
 export const NAV_LINKS = [
   { label: 'Home', path: '/' },
   { label: 'Projects', path: '/projects' },
@@ -37,6 +29,7 @@ export const CATEGORY_COLORS: Record<string, string> = {
   'Cloud': 'bg-blue-500/20 text-blue-400 border-blue-500/30',
   'IoT': 'bg-amber-500/20 text-amber-400 border-amber-500/30',
   'Fintech': 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
+  'Security': 'bg-red-500/20 text-red-400 border-red-500/30',
   'Backend': 'bg-red-500/20 text-red-400 border-red-500/30',
 };
 
