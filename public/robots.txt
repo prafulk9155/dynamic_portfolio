@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /Praful_Kumar_Resume_old.pdf
+
+Sitemap: https://prafulstack.online/sitemap.xml

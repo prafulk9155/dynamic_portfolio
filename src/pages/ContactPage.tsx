@@ -49,7 +49,7 @@ export default function ContactPage() {
     <>
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="Get in Touch" subtitle="Have a project in mind? Let's talk about it." />
+          <SectionHeading as="h1" title="Get in Touch" subtitle="Have a project in mind? Let's talk about it." />
 
           <div className="mt-12 grid gap-8 lg:grid-cols-5">
             <motion.div

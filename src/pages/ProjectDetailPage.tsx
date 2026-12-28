@@ -45,7 +45,7 @@ export default function ProjectDetailPage() {
             <div className="relative h-64 sm:h-80">
               <img
                 src={project.thumbnail}
-                alt={project.title}
+                alt={`${project.title} preview`}
                 className="h-full w-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />

@@ -18,7 +18,7 @@ export default function AboutPage() {
   return (
     <section className="py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading title="About Me" subtitle="My journey, skills, and what I can offer" />
+        <SectionHeading as="h1" title="About Me" subtitle="My journey, skills, and what I can offer" />
 
         <div className="mt-12 grid gap-8 lg:grid-cols-3">
           <motion.div

@@ -56,7 +56,7 @@ export default function ProjectsPage() {
   return (
     <section className="py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading title="All Projects" subtitle="Browse through my complete portfolio of work" />
+        <SectionHeading as="h1" title="All Projects" subtitle="Browse through my complete portfolio of work" />
 
         <div className="mt-10 space-y-4">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">

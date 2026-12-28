@@ -1,63 +1,88 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
-import { defineConfig, type Plugin } from 'vite';
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { build as viteBuild, defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
+import profile from './src/data/profile.json';
+import { PAGES, type PageMeta } from './src/utils/seo';
+
+const DEFAULT_IMAGE = '/og.jpg';
+
+const escape = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+function headTags({ path, title, description, image = DEFAULT_IMAGE, jsonLd }: PageMeta): string {
+  const url = new URL(path, profile.website).href;
+  const imageUrl = new URL(image, profile.website).href;
+  const meta = (kind: 'name' | 'property', key: string, value: string) => `<meta ${kind}="${key}" content="${escape(value)}" />`;
+  return [
+    `<title>${escape(title)}</title>`,
+    meta('name', 'description', description),
+    `<link rel="canonical" href="${url}" />`,
+    meta('property', 'og:title', title),
+    meta('property', 'og:description', description),
+    meta('property', 'og:url', url),
+    meta('property', 'og:image', imageUrl),
+    meta('property', 'og:image:alt', title),
+    meta('name', 'twitter:title', title),
+    meta('name', 'twitter:description', description),
+    meta('name', 'twitter:image', imageUrl),
+    `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonLd }).replace(/</g, '\\u003c')}</script>`,
+  ].join('\n    ');
+}
 
 /**
- * Writes one HTML file per route, so opening, refreshing or sharing a link such as
- * /projects/my-project works on a static host without rewrite rules. Each page gets
- * its own title, description and share image.
+ * Writes one HTML file per page, with its content and its own title, description, share image and structured data.
+ * Search engines and link previews can read a page without running JavaScript, and links such as
+ * /projects/my-project work on a static host without rewrite rules. Also writes sitemap.xml and 404.html.
  */
-function staticRoutes(): Plugin {
+function staticPages(): Plugin {
   let outDir = 'dist';
-  const readJson = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
-  const escape = (s: string) =>
-    s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-
   return {
-    name: 'static-routes',
+    name: 'static-pages',
     apply: 'build',
     configResolved(config) {
       outDir = config.build.outDir;
     },
-    closeBundle() {
-      const site: string = readJson('src/data/profile.json').website;
-      const projects: { slug: string; title: string; shortDescription: string; thumbnail: string }[] =
-        readJson('src/data/projects.json');
+    async closeBundle() {
       const base = readFileSync(join(outDir, 'index.html'), 'utf8');
+      for (const marker of ['<!--seo-->', '<!--app-->']) {
+        if (!base.includes(marker)) throw new Error(`index.html needs ${marker}`);
+      }
+      const fill = (head: string, app: string) => base.replace('<!--seo-->', () => head).replace('<!--app-->', () => app);
 
-      const setMeta = (html: string, key: string, value: string) =>
-        html.replace(new RegExp(`(<meta (?:name|property)="${key}" content=")[^"]*`), (_, start) => start + escape(value));
+      // Bundle the app for Node, and render each page with it
+      const serverDir = join('node_modules', '.cache', 'static-pages');
+      await viteBuild({
+        configFile: false,
+        logLevel: 'warn',
+        plugins: [react()],
+        publicDir: false,
+        ssr: { noExternal: true },
+        build: { ssr: 'src/entry-server.tsx', outDir: serverDir, emptyOutDir: true, rollupOptions: { output: { entryFileNames: 'entry.mjs' } } },
+      });
+      const { render } = await import(`${pathToFileURL(resolve(serverDir, 'entry.mjs')).href}?t=${Date.now()}`);
+      for (const page of PAGES) {
+        mkdirSync(join(outDir, page.path), { recursive: true });
+        writeFileSync(join(outDir, page.path, 'index.html'), fill(headTags(page), render(page.path)));
+      }
+      writeFileSync(
+        join(outDir, '404.html'),
+        fill('<title>Page not found | Praful Kumar</title>\n    <meta name="robots" content="noindex" />', render('/404'))
+      );
 
-      const page = (route: string, title: string, description?: string, image?: string) => {
-        const fullTitle = `${title} | Praful Kumar`;
-        let html = base.replace(/<title>[^<]*/, () => `<title>${escape(fullTitle)}`);
-        for (const key of ['og:title', 'twitter:title']) html = setMeta(html, key, fullTitle);
-        if (description) {
-          for (const key of ['description', 'og:description', 'twitter:description']) html = setMeta(html, key, description);
-        }
-        // Share previews don't show SVG images, so those pages keep the default one
-        if (image && !image.endsWith('.svg')) {
-          const url = new URL(image, site).href;
-          for (const key of ['og:image', 'twitter:image']) html = setMeta(html, key, url);
-        }
-        html = setMeta(html, 'og:url', `${site}/${route}`);
-        mkdirSync(join(outDir, route), { recursive: true });
-        writeFileSync(join(outDir, route, 'index.html'), html);
-      };
-
-      page('projects', 'Projects');
-      page('about', 'About');
-      page('contact', 'Contact');
-      for (const p of projects) page(`projects/${p.slug}`, p.title, p.shortDescription, p.thumbnail);
-      writeFileSync(join(outDir, '404.html'), base);
+      const urls = PAGES.map((page) => `  <url><loc>${new URL(page.path, profile.website).href}</loc></url>`);
+      writeFileSync(
+        join(outDir, 'sitemap.xml'),
+        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`
+      );
     },
   };
 }
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), staticRoutes()],
+  plugins: [react(), staticPages()],
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
