@@ -12,7 +12,7 @@ const techStack = ['React.js', 'Angular', 'Node.js', 'FastAPI', 'AWS', 'MongoDB'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
-  const resumeUrl = 'resumeUrl' in profile ? (profile as any).resumeUrl : null;
+  const resumeUrl = profile.resumeUrl;
 
   return (
     <footer
@@ -50,12 +50,12 @@ export default function Footer() {
               </a>
               {'phone' in profile && (
                 <a
-                  href={`tel:${(profile as any).phone}`}
+                  href={`tel:${profile.phone}`}
                   className="flex items-center gap-2 text-sm transition-colors hover:text-teal-500"
                   style={{ color: 'var(--text-muted)' }}
                 >
                   <Phone className="h-3.5 w-3.5 shrink-0" />
-                  {(profile as any).phone}
+                  {profile.phone}
                 </a>
               )}
               <span className="flex items-center gap-2 text-sm" style={{ color: 'var(--text-muted)' }}>
@@ -128,7 +128,6 @@ export default function Footer() {
                   style={{
                     backgroundColor: 'var(--badge-bg)',
                     color: 'var(--badge-text)',
-                    ringColor: 'var(--badge-border)',
                     outline: '1px solid var(--badge-border)',
                   }}
                 >

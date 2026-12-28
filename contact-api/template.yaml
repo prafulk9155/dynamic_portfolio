@@ -1,0 +1,186 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Contact form of the portfolio. Emails each message to one fixed address through Gmail SMTP.
+
+Parameters:
+  Sender:
+    Type: String
+    Description: The Gmail address that sends. Its app password is in the SSM parameter below.
+  Recipient:
+    Type: String
+    Description: The only address this function ever writes to.
+  PasswordParameter:
+    Type: String
+    Default: /taskflow-mailer/smtp-password
+    AllowedPattern: "/[a-zA-Z0-9/_.-]+"
+  DailyLimit:
+    Type: Number
+    Default: 40
+    MinValue: 1
+    MaxValue: 200
+    Description: Most messages a day (UTC), from all visitors together.
+  HourlyPerVisitor:
+    Type: Number
+    Default: 5
+    MinValue: 1
+
+Resources:
+  State:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      AttributeDefinitions: [{ AttributeName: id, AttributeType: S }]
+      KeySchema: [{ AttributeName: id, KeyType: HASH }]
+      ProvisionedThroughput: { ReadCapacityUnits: 1, WriteCapacityUnits: 1 }
+      TimeToLiveSpecification: { AttributeName: expires, Enabled: true }
+
+  Logs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      RetentionInDays: 14
+
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: contact
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - { Effect: Allow, Action: "dynamodb:UpdateItem", Resource: !GetAtt State.Arn }
+              - { Effect: Allow, Action: "ssm:GetParameter", Resource: !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter${PasswordParameter}" }
+              - { Effect: Allow, Action: ["logs:CreateLogStream", "logs:PutLogEvents"], Resource: !GetAtt Logs.Arn }
+
+  Contact:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.13
+      Handler: index.handler
+      Role: !GetAtt Role.Arn
+      Architectures: [arm64]
+      MemorySize: 256
+      Timeout: 25
+      LoggingConfig: { LogGroup: !Ref Logs }
+      Environment:
+        Variables:
+          SENDER: !Ref Sender
+          RECIPIENT: !Ref Recipient
+          PASSWORD: !Ref PasswordParameter
+          DAILY: !Ref DailyLimit
+          HOURLY: !Ref HourlyPerVisitor
+          ORIGINS: https://prafulstack.online,https://www.prafulstack.online
+          TABLE: !Ref State
+      Code:
+        ZipFile: |
+          import base64, hashlib, json, os, re, smtplib, ssl, time
+          from email.message import EmailMessage
+          from email.utils import formataddr, formatdate, make_msgid
+          import boto3
+          from botocore.exceptions import ClientError
+
+          E = os.environ
+          table = boto3.resource("dynamodb").Table(E["TABLE"])
+          ssm = boto3.client("ssm")
+          EMAIL = re.compile(r"[A-Za-z0-9._%+'-]{1,64}@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+")
+          LIMITS = {"name": 100, "email": 200, "subject": 150, "message": 5000}
+
+          def answer(code, detail):
+              return {"statusCode": code, "headers": {"Content-Type": "application/json"}, "body": json.dumps({"detail": detail})}
+
+          def allowed(key, most, seconds):
+              """Counts one more under this key; False once the limit is reached."""
+              try:
+                  table.update_item(Key={"id": key}, UpdateExpression="ADD n :one SET expires = :end",
+                      ConditionExpression="attribute_not_exists(n) OR n < :max",
+                      ExpressionAttributeValues={":one": 1, ":max": most, ":end": int(time.time()) + seconds})
+                  return True
+              except ClientError as e:
+                  if e.response["Error"]["Code"] != "ConditionalCheckFailedException":
+                      raise
+                  return False
+
+          def read(event):
+              raw = event.get("body") or ""
+              if len(raw) > 40000:
+                  return None
+              try:
+                  data = json.loads(base64.b64decode(raw) if event.get("isBase64Encoded") else raw)
+                  f = {k: data[k].strip() for k in LIMITS}
+                  f["trap"] = data.get("website")
+              except (ValueError, KeyError, TypeError, AttributeError):
+                  return None
+              if any(not f[k] or len(f[k]) > most for k, most in LIMITS.items()) or not EMAIL.fullmatch(f["email"]):
+                  return None
+              f["name"], f["subject"] = " ".join(f["name"].split()), " ".join(f["subject"].split())
+              return f
+
+          def send(f):
+              mail = EmailMessage()
+              mail["From"] = formataddr(("Portfolio contact form", E["SENDER"]))
+              mail["To"], mail["Reply-To"], mail["Date"] = E["RECIPIENT"], f["email"], formatdate()
+              mail["Subject"], mail["Message-ID"] = "[Portfolio] " + f["subject"], make_msgid(domain="prafulstack.online")
+              mail.set_content(f"Name: {f['name']}\nEmail: {f['email']}\nSubject: {f['subject']}\n\n{f['message']}\n\n--\nReply to this email to answer {f['name']}.\n")
+              password = ssm.get_parameter(Name=E["PASSWORD"], WithDecryption=True)["Parameter"]["Value"]
+              with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=15, context=ssl.create_default_context()) as s:
+                  s.login(E["SENDER"], password.replace(" ", ""))
+                  s.send_message(mail)
+
+          def handler(event, context):
+              http = event["requestContext"]["http"]
+              if http["method"] != "POST":
+                  return answer(405, "Use POST")
+              if (event.get("headers") or {}).get("origin") not in E["ORIGINS"].split(","):
+                  return answer(403, "Not allowed from this site")
+              f = read(event)
+              if not f:
+                  return answer(422, "Please check the fields and try again.")
+              if f["trap"]:
+                  return answer(200, "sent")  # a bot filled the hidden field
+              visitor = hashlib.sha256(http["sourceIp"].encode()).hexdigest()[:32]
+              try:
+                  if not allowed(f"ip#{visitor}#{int(time.time() // 3600)}", int(E["HOURLY"]), 7200):
+                      return answer(429, "Too many messages. Please try again in an hour.")
+                  if not allowed(time.strftime("day#%Y-%m-%d", time.gmtime()), int(E["DAILY"]), 172800):
+                      return answer(429, "Too many messages today. Please try again tomorrow.")
+                  send(f)
+              except (OSError, smtplib.SMTPException, ClientError) as e:
+                  print("failed", type(e).__name__, getattr(e, "smtp_code", ""))
+                  return answer(502, "The message could not be sent.")
+              print("sent")
+              return answer(200, "sent")
+
+  Url:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !Ref Contact
+      AuthType: NONE  # public, like any contact form; the function limits what it accepts
+      Cors:
+        AllowOrigins: ["https://prafulstack.online", "https://www.prafulstack.online"]
+        AllowMethods: [POST]
+        AllowHeaders: [content-type]
+        MaxAge: 3600
+
+  AllowUrl:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Contact
+      Action: lambda:InvokeFunctionUrl
+      Principal: "*"
+      FunctionUrlAuthType: NONE
+
+  AllowUrlInvoke:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Contact
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
+Outputs:
+  ContactUrl:
+    Description: Value of contactApi in src/data/profile.json
+    Value: !GetAtt Url.FunctionUrl

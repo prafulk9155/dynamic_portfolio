@@ -75,7 +75,7 @@ export default function AboutPage() {
               <h3 className="mb-4 text-lg font-semibold text-slate-200">My Journey</h3>
               <div className="relative space-y-0">
                 {profile.journey.map((item, i) => (
-                  <div key={item.year} className="flex gap-4 pb-6 last:pb-0">
+                  <div key={item.event} className="flex gap-4 pb-6 last:pb-0">
                     <div className="flex flex-col items-center">
                       <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-500/10 text-xs font-bold text-teal-400">
                         {item.year.slice(2)}

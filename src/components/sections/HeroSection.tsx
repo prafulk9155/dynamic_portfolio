@@ -44,9 +44,9 @@ export default function HeroSection() {
               <Link to="/contact">
                 <Button variant="outline" size="lg">Get in Touch</Button>
               </Link>
-              {'resumeUrl' in profile && (profile as any).resumeUrl && (
+              {profile.resumeUrl && (
                 <a
-                  href={(profile as any).resumeUrl}
+                  href={profile.resumeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   download="Praful_Kumar_Resume.pdf"

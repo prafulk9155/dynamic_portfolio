@@ -1,7 +1,11 @@
 [
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/exam-prep-home.webp",
+      "/shots/exam-prep-exam-hub.webp",
+      "/shots/exam-prep-study.webp"
+    ],
     "liveDemo": "",
     "slug": "exam-prep-platform",
     "title": "Exam Prep Platform (UPSC / State PCS)",
@@ -47,7 +51,7 @@
       "Daily UPSC/PCS news ingestion"
     ],
     "github": "",
-    "thumbnail": "/thumbs/exam-prep-platform.svg",
+    "thumbnail": "/shots/exam-prep-home.webp",
     "featured": true,
     "id": 13,
     "order": 1
@@ -456,7 +460,10 @@
     "role": "Full Stack Developer",
     "liveDemo": "",
     "teamSize": "Solo",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/human-only-api-home.webp",
+      "/shots/human-only-api-attacks.webp"
+    ],
     "slug": "human-only-api",
     "title": "Human-Only API",
     "shortDescription": "An API that refuses Postman, copied cURL commands and scripts, and needs a fingerprint, face or PIN for every change.",
@@ -490,7 +497,7 @@
       "Recovery for a lost passkey"
     ],
     "github": "",
-    "thumbnail": "/thumbs/human-only-api.svg",
+    "thumbnail": "/shots/human-only-api-home.webp",
     "featured": false,
     "id": 28,
     "order": 10
@@ -499,7 +506,10 @@
     "role": "Full Stack Developer",
     "liveDemo": "",
     "teamSize": "Team",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/animal-welfare-home.webp",
+      "/shots/animal-welfare-rescue.webp"
+    ],
     "slug": "animal-welfare-platform",
     "title": "Animal Welfare Platform",
     "shortDescription": "Adoption, rescue and care platform for India with a website, a mobile app and a rules engine for legal compliance.",
@@ -539,7 +549,7 @@
       "Store release of the mobile app"
     ],
     "github": "",
-    "thumbnail": "/thumbs/animal-welfare-platform.svg",
+    "thumbnail": "/shots/animal-welfare-home.webp",
     "featured": false,
     "id": 31,
     "order": 11
@@ -915,9 +925,7 @@
     "github": "",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
+    "screenshots": [],
     "featured": false,
     "order": 19
   },
@@ -968,12 +976,16 @@
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/developer-tools-home.webp",
+      "/shots/developer-tools-json.webp",
+      "/shots/developer-tools-interview.webp"
+    ],
     "liveDemo": "",
     "slug": "developer-tools-suite",
     "title": "Developer Tools Suite",
-    "shortDescription": "20+ browser-based developer tools (JSON, JWT, regex, SQL, CSV charts, API client, QR, diff) plus interview prep with an AI mock interviewer.",
-    "fullDescription": "A web app that bundles everyday developer utilities that run entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
+    "shortDescription": "17 browser-based developer tools (JSON, JWT, regex, SQL, CSV charts, API client, QR, diff) plus interview prep with an AI mock interviewer.",
+    "fullDescription": "A web app that bundles everyday developer utilities, most of them running entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
     "category": [
       "Frontend",
       "Developer Tools",
@@ -990,7 +1002,7 @@
       "Vercel"
     ],
     "features": [
-      "20+ client-side developer tools",
+      "17 developer tools, 13 of them running fully in the browser",
       "Device preview: test a site on 17 device sizes, with up to 4 side by side",
       "CSV viewer with instant charts",
       "API client and database toolkit",
@@ -1009,14 +1021,16 @@
       "Saved interview history"
     ],
     "github": "",
-    "thumbnail": "/thumbs/developer-tools-suite.svg",
+    "thumbnail": "/shots/developer-tools-home.webp",
     "featured": false,
     "id": 15,
     "order": 21
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/couple-game-home.webp"
+    ],
     "liveDemo": "",
     "slug": "couple-life-3d-game",
     "title": "Couple-Life 3D Web Game",
@@ -1052,7 +1066,7 @@
       "Shared memories timeline"
     ],
     "github": "",
-    "thumbnail": "/thumbs/couple-life-3d-game.svg",
+    "thumbnail": "/shots/couple-game-home.webp",
     "featured": false,
     "id": 16,
     "order": 22
@@ -1097,9 +1111,10 @@
     ],
     "github": "https://github.com/prafulk9155/dynamic_portfolio",
     "liveDemo": "https://prafulstack.online",
-    "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "thumbnail": "/shots/portfolio-home.webp",
     "screenshots": [
-      "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "/shots/portfolio-home.webp",
+      "/shots/portfolio-projects.webp"
     ],
     "featured": false,
     "order": 23
@@ -1147,9 +1162,7 @@
     "github": "",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
+    "screenshots": [],
     "featured": false,
     "order": 24
   },
@@ -1196,9 +1209,7 @@
     "github": "https://github.com/praful-hobbies/blogging-backend",
     "liveDemo": "https://blog-app-backend-coral.vercel.app",
     "thumbnail": "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
+    "screenshots": [],
     "featured": false,
     "order": 25
   },

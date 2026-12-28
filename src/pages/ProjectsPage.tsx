@@ -38,7 +38,12 @@ export default function ProjectsPage() {
 
   const { data: paginated, totalPages } = paginate(filtered, page, PROJECTS_PER_PAGE);
 
-  const hasActiveFilters = selectedCategory || selectedTech || selectedStatus;
+  const hasActiveFilters = search || selectedCategory || selectedTech || selectedStatus;
+
+  const goToPage = (next: number) => {
+    setPage(next);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   const clearFilters = () => {
     setSelectedCategory('');
@@ -73,7 +78,8 @@ export default function ProjectsPage() {
               </Button>
               <select
                 value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
+                aria-label="Sort projects"
+                onChange={(e) => { setSortBy(e.target.value); setPage(1); }}
                 className="rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-slate-300 focus:border-teal-500 focus:outline-none"
               >
                 {SORT_OPTIONS.map((opt) => (
@@ -161,7 +167,7 @@ export default function ProjectsPage() {
             </motion.div>
           )}
 
-          {hasActiveFilters && (
+          {(selectedCategory || selectedTech || selectedStatus) && (
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-slate-500">Active:</span>
               {selectedCategory && (
@@ -203,14 +209,14 @@ export default function ProjectsPage() {
               variant="ghost"
               size="sm"
               disabled={page === 1}
-              onClick={() => setPage(page - 1)}
+              onClick={() => goToPage(page - 1)}
             >
               Previous
             </Button>
             {Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (
               <button
                 key={p}
-                onClick={() => setPage(p)}
+                onClick={() => goToPage(p)}
                 className={`h-9 w-9 rounded-lg text-sm font-medium transition-colors ${
                   p === page ? 'bg-teal-600 text-white' : 'text-slate-400 hover:bg-slate-800'
                 }`}
@@ -222,7 +228,7 @@ export default function ProjectsPage() {
               variant="ghost"
               size="sm"
               disabled={page === totalPages}
-              onClick={() => setPage(page + 1)}
+              onClick={() => goToPage(page + 1)}
             >
               Next
             </Button>

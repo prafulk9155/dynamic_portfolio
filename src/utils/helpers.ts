@@ -1,4 +1,7 @@
+import type projectList from '../data/projects.json';
 import { CATEGORY_COLORS, STATUS_COLORS } from './constants';
+
+type Project = (typeof projectList)[number];
 
 export function getStatusColor(status: string): string {
   return STATUS_COLORS[status] || 'bg-slate-500/20 text-slate-400 border-slate-500/30';
@@ -30,9 +33,9 @@ export function getAllTechStacks(projects: { techStack: string[] }[]): string[] 
 }
 
 export function filterProjects(
-  projects: any[],
+  projects: Project[],
   { search, category, techStack, status }: { search?: string; category?: string; techStack?: string; status?: string }
-): any[] {
+): Project[] {
   return projects.filter((project) => {
     const matchesSearch =
       !search ||
@@ -47,7 +50,7 @@ export function filterProjects(
   });
 }
 
-export function sortProjects(projects: any[], sortBy: string): any[] {
+export function sortProjects(projects: Project[], sortBy: string): Project[] {
   const sorted = [...projects];
   switch (sortBy) {
     case 'latest':
