@@ -497,55 +497,6 @@
   },
   {
     "role": "Full Stack Developer",
-    "liveDemo": "",
-    "teamSize": "Team",
-    "screenshots": [],
-    "slug": "animal-welfare-platform",
-    "title": "Animal Welfare Platform",
-    "shortDescription": "Adoption, rescue and care platform for India with a website, a mobile app and a rules engine for legal compliance.",
-    "fullDescription": "A platform that connects people with shelters and partners to adopt, rescue and care for dogs. The website and the native mobile app share one FastAPI backend with PostgreSQL, Redis and Celery. Adoption is free and passes through a server-side compliance rules engine. Development and live run as separate environments, and the live deploy script goes back by itself if a release fails.",
-    "category": [
-      "Full Stack",
-      "Mobile",
-      "Social Impact"
-    ],
-    "techStack": [
-      "React",
-      "TypeScript",
-      "Material UI",
-      "React Native",
-      "Expo",
-      "FastAPI",
-      "PostgreSQL",
-      "Redis",
-      "Celery",
-      "Docker",
-      "Cashfree"
-    ],
-    "features": [
-      "Adoption, rescue, and lost-and-found reports",
-      "Server-side compliance rules engine",
-      "Sign-in with rotating tokens, TOTP and passkeys",
-      "Payments for partner plans",
-      "Separate development and live environments with automatic rollback"
-    ],
-    "status": "In Progress",
-    "timeline": "Dec 2026 – Present",
-    "challenges": [
-      "Turning animal welfare law into rules the server can enforce",
-      "Updating a live database without losing the old one"
-    ],
-    "futureImprovements": [
-      "Store release of the mobile app"
-    ],
-    "github": "",
-    "thumbnail": "/thumbs/animal-welfare-platform.svg",
-    "featured": false,
-    "id": 31,
-    "order": 11
-  },
-  {
-    "role": "Full Stack Developer",
     "screenshots": [
       "/shots/chatbot-widget.webp",
       "/shots/chatbot-admin.webp",
@@ -593,7 +544,7 @@
     "thumbnail": "/shots/chatbot-widget.webp",
     "featured": false,
     "id": 18,
-    "order": 12
+    "order": 11
   },
   {
     "role": "Full Stack Developer",
@@ -641,7 +592,7 @@
     "featured": false,
     "id": 34,
     "thumbnail": "/thumbs/ai-admission-assistant.svg",
-    "order": 13
+    "order": 12
   },
   {
     "role": "Full Stack Developer",
@@ -693,7 +644,7 @@
     "thumbnail": "/shots/messaging-chat.webp",
     "featured": false,
     "id": 19,
-    "order": 14
+    "order": 13
   },
   {
     "role": "Full Stack Developer",
@@ -738,7 +689,7 @@
     "thumbnail": "/thumbs/transactional-email-service.svg",
     "featured": false,
     "id": 29,
-    "order": 15
+    "order": 14
   },
   {
     "role": "Full Stack Developer",
@@ -780,7 +731,7 @@
     "thumbnail": "/thumbs/serverless-uptime-backups.svg",
     "featured": false,
     "id": 30,
-    "order": 16
+    "order": 15
   },
   {
     "role": "Full Stack Developer",
@@ -828,7 +779,7 @@
     "thumbnail": "/shots/ai-memory-home.webp",
     "featured": false,
     "id": 25,
-    "order": 17
+    "order": 16
   },
   {
     "role": "Full Stack Developer",
@@ -872,7 +823,7 @@
     "thumbnail": "/thumbs/server-monitoring-dashboard.svg",
     "featured": false,
     "id": 20,
-    "order": 18
+    "order": 17
   },
   {
     "id": 3,
@@ -919,7 +870,7 @@
       "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 19
+    "order": 18
   },
   {
     "role": "Full Stack Developer",
@@ -964,7 +915,7 @@
     "thumbnail": "/thumbs/interactive-exam-maps.svg",
     "featured": false,
     "id": 21,
-    "order": 20
+    "order": 19
   },
   {
     "role": "Full Stack Developer",
@@ -1012,50 +963,7 @@
     "thumbnail": "/thumbs/developer-tools-suite.svg",
     "featured": false,
     "id": 15,
-    "order": 21
-  },
-  {
-    "role": "Full Stack Developer",
-    "screenshots": [],
-    "liveDemo": "",
-    "slug": "couple-life-3d-game",
-    "title": "Couple-Life 3D Web Game",
-    "shortDescription": "Interactive couple-lifestyle web game (home, dates, rides, trips, plans) with 3D scenes, designed from an Indian perspective.",
-    "fullDescription": "A couple-friendly web game where two people build a shared life — home, date nights, rides, trips and plans. Built with Next.js end to end, MongoDB Atlas for data, Three.js 3D scenes and motion UI, deployed on Vercel with a branch + PR workflow.",
-    "category": [
-      "Full Stack",
-      "Game",
-      "3D"
-    ],
-    "techStack": [
-      "Next.js",
-      "React",
-      "Three.js",
-      "Framer Motion",
-      "MongoDB Atlas",
-      "Vercel"
-    ],
-    "features": [
-      "3D scenes with Three.js",
-      "Desi date nights, couple chat and living-together features",
-      "Full-stack Next.js app",
-      "Deployed on Vercel"
-    ],
-    "status": "In Progress",
-    "teamSize": "Solo",
-    "timeline": "2026 – Present",
-    "challenges": [
-      "Keeping 3D scenes smooth on mobile browsers"
-    ],
-    "futureImprovements": [
-      "More mini-games",
-      "Shared memories timeline"
-    ],
-    "github": "",
-    "thumbnail": "/thumbs/couple-life-3d-game.svg",
-    "featured": false,
-    "id": 16,
-    "order": 22
+    "order": 20
   },
   {
     "id": 2,
@@ -1102,7 +1010,7 @@
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 23
+    "order": 21
   },
   {
     "id": 4,
@@ -1151,7 +1059,7 @@
       "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 24
+    "order": 22
   },
   {
     "id": 5,
@@ -1200,7 +1108,7 @@
       "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 25
+    "order": 23
   },
   {
     "id": 8,
@@ -1244,7 +1152,7 @@
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 26
+    "order": 24
   },
   {
     "id": 9,
@@ -1288,7 +1196,7 @@
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 27
+    "order": 25
   },
   {
     "id": 11,
@@ -1333,7 +1241,7 @@
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 28
+    "order": 26
   },
   {
     "id": 12,
@@ -1377,7 +1285,7 @@
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 29
+    "order": 27
   },
   {
     "role": "Full Stack Developer",
@@ -1420,7 +1328,7 @@
     "thumbnail": "/thumbs/customer-support-chat.svg",
     "featured": false,
     "id": 22,
-    "order": 30
+    "order": 28
   },
   {
     "role": "Full Stack Developer",
@@ -1460,6 +1368,6 @@
     "thumbnail": "/thumbs/task-priority-ai.svg",
     "featured": false,
     "id": 23,
-    "order": 31
+    "order": 29
   }
 ]
