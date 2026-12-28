@@ -31,7 +31,9 @@
       "Centralized CMS admin for users, plans, coupons and content",
       "AI with automatic multi-provider fallback (Cerebras → Gemini / Groq)",
       "Dev → staging → prod release flow",
-      "Interactive maps module linked to previous-year questions"
+      "Interactive maps module linked to previous-year questions",
+      "Mock papers in English and Hindi, with a language switch",
+      "Practice targets clearly labelled as AI, kept out of real ranks"
     ],
     "status": "In Progress",
     "teamSize": "Solo",
@@ -49,6 +51,52 @@
     "featured": true,
     "id": 13,
     "order": 1
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "github": "",
+    "timeline": "Dec 2026",
+    "slug": "remote-mcp-connector",
+    "title": "Remote MCP Connector for Claude",
+    "shortDescription": "A remote MCP server with OAuth that lets Claude read, create and update tasks in my task manager, even when my computer is off.",
+    "fullDescription": "A remote Model Context Protocol server built into my task manager's API. A user adds it to Claude as a custom connector, signs in on the app's own page, and Claude can then work with their projects and tasks through seven typed tools. Sign-in uses OAuth with PKCE, one-hour access tokens and refresh tokens that are replaced on every use, so Claude never sees the password. Each tool runs the same code as the website, so access rules and notifications stay the same. There is no delete tool, and the server keeps no sessions, so a restart does not break a connection. I use it to track work across my own projects.",
+    "category": [
+      "AI",
+      "Backend",
+      "Developer Tools"
+    ],
+    "techStack": [
+      "MCP TypeScript SDK",
+      "Node.js",
+      "Express.js",
+      "OAuth 2.0 / PKCE",
+      "Zod",
+      "MongoDB",
+      "JWT"
+    ],
+    "features": [
+      "Seven tools to list, read, create and update projects, tasks and comments",
+      "OAuth sign-in with PKCE and rotating refresh tokens",
+      "Codes and refresh tokens stored only as hashes",
+      "Same access rules as the website, with no delete tool",
+      "Stateless Streamable HTTP transport",
+      "Automated tests for sign-in, tokens and tools"
+    ],
+    "status": "Completed",
+    "challenges": [
+      "Giving an AI useful access without letting it delete anything",
+      "Keeping connections alive on a server that sleeps and restarts"
+    ],
+    "futureImprovements": [
+      "Support for other MCP clients"
+    ],
+    "featured": true,
+    "id": 32,
+    "thumbnail": "/thumbs/remote-mcp-connector.svg",
+    "order": 2
   },
   {
     "role": "Full Stack Developer",
@@ -85,8 +133,10 @@
       "Critic loop that rejects invented skills and numbers",
       "Human approval step: approve, edit or reject",
       "Skill memory and saved preferences",
-      "Evaluation set with quality gates and LLM-as-judge",
-      "MCP server, so it can be used from Claude Desktop"
+      "28 labelled evaluation cases with quality gates and LLM-as-judge",
+      "MCP server, so it can be used from Claude Desktop",
+      "Password login for the web UI",
+      "Optional embeddings to match skills by meaning"
     ],
     "status": "Completed",
     "timeline": "Dec 2026",
@@ -101,7 +151,7 @@
     "thumbnail": "/shots/job-assistant-overview.webp",
     "featured": true,
     "id": 24,
-    "order": 2
+    "order": 3
   },
   {
     "role": "Full Stack Developer",
@@ -151,13 +201,13 @@
     "thumbnail": "/thumbs/ai-database-assistant.svg",
     "featured": true,
     "id": 26,
-    "order": 3
+    "order": 4
   },
   {
     "id": 1,
     "slug": "task-management-application",
     "title": "Task Management Application",
-    "shortDescription": "Task manager for teams: boards, calendar, time tracking, AI writing help, and tasks that finish when a GitHub PR is merged.",
+    "shortDescription": "Task manager for teams: boards, calendar, time tracking, AI writing help, a Claude connector, and tasks that finish when a GitHub PR is merged.",
     "fullDescription": "A task manager where teams keep projects, tasks and due dates on one board. The home page lays out the next two weeks of work, and each task holds subtasks, comments, images, an estimate and a timer. AI can fix the wording of a task or write its description, and a signed GitHub webhook marks a task done when its pull request is merged. Updates are grouped into one summary email. Pages open from saved data while the free API server wakes up.",
     "category": [
       "Full Stack",
@@ -173,6 +223,7 @@
       "MongoDB",
       "JWT",
       "GitHub Webhooks",
+      "MCP",
       "AWS Lambda"
     ],
     "features": [
@@ -180,7 +231,8 @@
       "Estimates, timers and time tracking",
       "AI writing help for task names and descriptions",
       "Tasks finish when their GitHub pull request is merged",
-      "Summary emails and in-app notifications",
+      "Claude connector (remote MCP server) to manage tasks from a chat",
+      "Morning and summary emails, and in-app notifications",
       "Project access rules enforced by the API",
       "Light and dark themes"
     ],
@@ -193,7 +245,6 @@
       "Keeping live and development data apart on one database server"
     ],
     "futureImprovements": [
-      "Daily morning email",
       "Always-on hosting"
     ],
     "github": "",
@@ -205,8 +256,8 @@
       "/shots/task-manager-calendar.webp",
       "/shots/task-manager-task.webp"
     ],
-    "featured": true,
-    "order": 4
+    "featured": false,
+    "order": 5
   },
   {
     "role": "Full Stack Developer",
@@ -257,7 +308,7 @@
     "thumbnail": "/shots/object-remover-compare.webp",
     "featured": true,
     "id": 17,
-    "order": 5
+    "order": 6
   },
   {
     "role": "Full Stack Developer",
@@ -309,7 +360,7 @@
     "thumbnail": "/shots/search-index-search.webp",
     "featured": true,
     "id": 14,
-    "order": 6
+    "order": 7
   },
   {
     "role": "Full Stack Developer",
@@ -352,7 +403,54 @@
     "thumbnail": "/thumbs/shared-ai-gateway.svg",
     "featured": false,
     "id": 27,
-    "order": 7
+    "order": 8
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "github": "",
+    "timeline": "Dec 2026 – Present",
+    "slug": "ai-marketing-engine",
+    "title": "AI Marketing Engine",
+    "shortDescription": "Plans, writes, checks and schedules social posts for several products, and holds anything doubtful for a person.",
+    "fullDescription": "One app that prepares marketing for many products, where each product is a single brand file. Every evening it plans the next day's posts, writes them through my shared AI gateway, and checks them twice: fixed rules for numbers, banned phrases, links and repeats, then a second look by the AI. It draws an image card with Hindi support, and waits for approval on a phone. Publishers for Telegram, Facebook and Instagram and tracked links are built. It is being tested in dry-run mode before launch.",
+    "category": [
+      "AI",
+      "Full Stack",
+      "Productivity"
+    ],
+    "techStack": [
+      "Node.js",
+      "SQLite",
+      "Sharp",
+      "Docker",
+      "LLM Gateway",
+      "Telegram Bot API",
+      "Meta Graph API"
+    ],
+    "features": [
+      "Brand files that list the only claims a post may make",
+      "Rule checks plus an AI review for every post",
+      "Approval queue and dashboard made for the phone",
+      "Posts with facts to check always wait for a person",
+      "Never posts twice, with a stop button for all publishing",
+      "Tracked links whose clicks shape the next plan"
+    ],
+    "status": "In Progress",
+    "challenges": [
+      "Stopping the AI from inventing numbers or claims",
+      "Avoiding duplicate posts when a channel's answer is unclear"
+    ],
+    "futureImprovements": [
+      "Live publishing after the dry run",
+      "Reels and videos"
+    ],
+    "featured": false,
+    "id": 33,
+    "thumbnail": "/thumbs/ai-marketing-engine.svg",
+    "order": 9
   },
   {
     "role": "Full Stack Developer",
@@ -395,7 +493,7 @@
     "thumbnail": "/thumbs/human-only-api.svg",
     "featured": false,
     "id": 28,
-    "order": 8
+    "order": 10
   },
   {
     "role": "Full Stack Developer",
@@ -444,7 +542,7 @@
     "thumbnail": "/thumbs/animal-welfare-platform.svg",
     "featured": false,
     "id": 31,
-    "order": 9
+    "order": 11
   },
   {
     "role": "Full Stack Developer",
@@ -495,7 +593,55 @@
     "thumbnail": "/shots/chatbot-widget.webp",
     "featured": false,
     "id": 18,
-    "order": 10
+    "order": 12
+  },
+  {
+    "role": "Full Stack Developer",
+    "liveDemo": "",
+    "teamSize": "Solo",
+    "screenshots": [],
+    "github": "",
+    "timeline": "Dec 2026 – Present",
+    "slug": "ai-admission-assistant",
+    "title": "AI Admission Assistant",
+    "shortDescription": "Website chat for coaching institutes that answers in English, Hindi or Hinglish and collects enquiries with consent.",
+    "fullDescription": "A chat assistant that answers students and parents about courses, fees, batches and timings using only the institute's own details. When someone shows interest it asks for consent, then collects name, phone, course and city one question at a time. The server runs those questions itself, so contact details typed there are never sent to the AI provider. One install serves many institutes, each with its own knowledge, keys and form.",
+    "category": [
+      "AI",
+      "Full Stack",
+      "EdTech"
+    ],
+    "techStack": [
+      "Node.js",
+      "MariaDB",
+      "MySQL FULLTEXT",
+      "SSE",
+      "Cerebras",
+      "Groq",
+      "Gemini",
+      "GitHub Actions"
+    ],
+    "features": [
+      "Answers in English, Hindi and Hinglish from the institute's data",
+      "Consent asked and saved before any contact detail",
+      "Lead form questions never sent to the AI provider",
+      "Admin page with lead status, chat and CSV export",
+      "One script tag to add it to a website",
+      "Unit, database and end-to-end tests in CI"
+    ],
+    "status": "In Progress",
+    "challenges": [
+      "Handling questions asked in the middle of the lead form",
+      "Accepting phone numbers and names typed in many ways"
+    ],
+    "futureImprovements": [
+      "Counsellor alerts",
+      "WhatsApp chat"
+    ],
+    "featured": false,
+    "id": 34,
+    "thumbnail": "/thumbs/ai-admission-assistant.svg",
+    "order": 13
   },
   {
     "role": "Full Stack Developer",
@@ -547,7 +693,7 @@
     "thumbnail": "/shots/messaging-chat.webp",
     "featured": false,
     "id": 19,
-    "order": 11
+    "order": 14
   },
   {
     "role": "Full Stack Developer",
@@ -592,7 +738,7 @@
     "thumbnail": "/thumbs/transactional-email-service.svg",
     "featured": false,
     "id": 29,
-    "order": 12
+    "order": 15
   },
   {
     "role": "Full Stack Developer",
@@ -634,7 +780,7 @@
     "thumbnail": "/thumbs/serverless-uptime-backups.svg",
     "featured": false,
     "id": 30,
-    "order": 13
+    "order": 16
   },
   {
     "role": "Full Stack Developer",
@@ -682,7 +828,7 @@
     "thumbnail": "/shots/ai-memory-home.webp",
     "featured": false,
     "id": 25,
-    "order": 14
+    "order": 17
   },
   {
     "role": "Full Stack Developer",
@@ -726,7 +872,7 @@
     "thumbnail": "/thumbs/server-monitoring-dashboard.svg",
     "featured": false,
     "id": 20,
-    "order": 15
+    "order": 18
   },
   {
     "id": 3,
@@ -773,7 +919,7 @@
       "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 16
+    "order": 19
   },
   {
     "role": "Full Stack Developer",
@@ -818,7 +964,7 @@
     "thumbnail": "/thumbs/interactive-exam-maps.svg",
     "featured": false,
     "id": 21,
-    "order": 17
+    "order": 20
   },
   {
     "role": "Full Stack Developer",
@@ -845,6 +991,7 @@
     ],
     "features": [
       "20+ client-side developer tools",
+      "Device preview: test a site on 17 device sizes, with up to 4 side by side",
       "CSV viewer with instant charts",
       "API client and database toolkit",
       "ATS resume scorer",
@@ -865,7 +1012,7 @@
     "thumbnail": "/thumbs/developer-tools-suite.svg",
     "featured": false,
     "id": 15,
-    "order": 18
+    "order": 21
   },
   {
     "role": "Full Stack Developer",
@@ -908,7 +1055,7 @@
     "thumbnail": "/thumbs/couple-life-3d-game.svg",
     "featured": false,
     "id": 16,
-    "order": 19
+    "order": 22
   },
   {
     "id": 2,
@@ -955,7 +1102,7 @@
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 20
+    "order": 23
   },
   {
     "id": 4,
@@ -1004,7 +1151,7 @@
       "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 21
+    "order": 24
   },
   {
     "id": 5,
@@ -1053,7 +1200,7 @@
       "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
     ],
     "featured": false,
-    "order": 22
+    "order": 25
   },
   {
     "id": 8,
@@ -1097,7 +1244,7 @@
     "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 23
+    "order": 26
   },
   {
     "id": 9,
@@ -1141,7 +1288,7 @@
     "thumbnail": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 24
+    "order": 27
   },
   {
     "id": 11,
@@ -1186,7 +1333,7 @@
     "thumbnail": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 25
+    "order": 28
   },
   {
     "id": 12,
@@ -1230,7 +1377,7 @@
     "thumbnail": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
     "screenshots": [],
     "featured": false,
-    "order": 26
+    "order": 29
   },
   {
     "role": "Full Stack Developer",
@@ -1273,7 +1420,7 @@
     "thumbnail": "/thumbs/customer-support-chat.svg",
     "featured": false,
     "id": 22,
-    "order": 27
+    "order": 30
   },
   {
     "role": "Full Stack Developer",
@@ -1313,6 +1460,6 @@
     "thumbnail": "/thumbs/task-priority-ai.svg",
     "featured": false,
     "id": 23,
-    "order": 28
+    "order": 31
   }
 ]

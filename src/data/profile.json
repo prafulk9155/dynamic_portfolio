@@ -2,7 +2,7 @@
   "name": "Praful Kumar",
   "title": "Full Stack Engineer | React | Angular | Node.js | Python | AI/LLM Apps",
   "tagline": "Building scalable web applications that solve real-world problems",
-  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), build AI agents, RAG assistants and multi-provider LLM gateways, and run my own stack on cloud VMs, AWS and Cloudflare with Docker and staged dev → staging → prod releases.",
+  "bio": "Full Stack Engineer with 4 years of experience building production web apps with React, Angular, Next.js, Node.js and Python (FastAPI). I design REST APIs and search systems (Elasticsearch, Tantivy), build AI agents, MCP servers, RAG assistants and multi-provider LLM gateways, and run my own stack on cloud VMs, AWS and Cloudflare with Docker and staged dev → staging → prod releases.",
   "location": "New Delhi, India",
   "email": "Prafulk9155@gmail.com",
   "phone": "+91 8340735961",
@@ -55,7 +55,7 @@
         "PHP",
         "REST API Design",
         "Microservices",
-        "JWT / OAuth",
+        "JWT / OAuth 2.0 / PKCE",
         "Central Auth / SSO",
         "WebSockets",
         "Cron & Automation Jobs",
@@ -86,7 +86,7 @@
         "ONNX Runtime",
         "OpenCV / Inpainting",
         "AI Agents (LangGraph)",
-        "MCP",
+        "MCP Servers (remote, OAuth)",
         "RAG",
         "Cloudflare Workers AI",
         "LLM Gateway & Usage Limits"
@@ -192,7 +192,7 @@
     {
       "title": "AI Integration",
       "icon": "brain",
-      "description": "Adding LLM features to real products — AI agents, chatbots over your own data, and multi-provider fallback with usage limits (Cerebras, Groq, Gemini, Workers AI, Ollama)"
+      "description": "Adding LLM features to real products — AI agents, MCP connectors, chatbots over your own data, and multi-provider fallback with usage limits (Cerebras, Groq, Gemini, Workers AI, Ollama)"
     },
     {
       "title": "Cloud & Self-Hosting",
@@ -253,6 +253,10 @@
     {
       "year": "2026",
       "event": "Built shared services for all my apps: AI gateway, email service, and serverless uptime and backup checks on AWS"
+    },
+    {
+      "year": "2026",
+      "event": "Built a remote MCP connector with OAuth, so Claude can manage tasks in my own task manager"
     }
   ],
   "education": [
