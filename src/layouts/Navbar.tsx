@@ -13,7 +13,7 @@ interface NavbarProps {
 
 const firstName = profile.name.split(' ')[0];
 const lastName = profile.name.split(' ')[1];
-const resumeUrl = 'resumeUrl' in profile ? (profile as any).resumeUrl : null;
+const resumeUrl = profile.resumeUrl;
 
 export default function Navbar({ theme, toggleTheme }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);

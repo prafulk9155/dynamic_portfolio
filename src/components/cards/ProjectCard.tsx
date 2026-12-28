@@ -37,7 +37,7 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
         </div>
       )}
 
-      <div className="relative h-48 overflow-hidden">
+      <Link to={`/projects/${project.slug}`} tabIndex={-1} aria-hidden="true" className="relative block h-48 overflow-hidden">
         <img
           src={project.thumbnail}
           alt={project.title}
@@ -45,12 +45,12 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
           className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent" />
-      </div>
+      </Link>
 
       <div className="p-5">
         <div className="mb-2 flex items-start justify-between gap-2">
           <h3 className="text-lg font-semibold text-slate-100 transition-colors group-hover:text-teal-400">
-            {project.title}
+            <Link to={`/projects/${project.slug}`}>{project.title}</Link>
           </h3>
           <Badge className={getStatusColor(project.status)}>{project.status}</Badge>
         </div>

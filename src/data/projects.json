@@ -1,7 +1,11 @@
 [
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/exam-prep-home.webp",
+      "/shots/exam-prep-exam-hub.webp",
+      "/shots/exam-prep-study.webp"
+    ],
     "liveDemo": "",
     "slug": "exam-prep-platform",
     "title": "Exam Prep Platform (UPSC / State PCS)",
@@ -47,10 +51,16 @@
       "Daily UPSC/PCS news ingestion"
     ],
     "github": "",
-    "thumbnail": "/thumbs/exam-prep-platform.svg",
+    "thumbnail": "/shots/exam-prep-home.webp",
     "featured": true,
     "id": 13,
-    "order": 1
+    "order": 1,
+    "fixes": [
+      "Timed-out tests now submit every answer the student gave",
+      "Every question shown is scored, and a repeated submit counts once",
+      "A warning before submitting with unanswered questions",
+      "The daily trial limit resets at midnight IST"
+    ]
   },
   {
     "role": "Full Stack Developer",
@@ -257,7 +267,11 @@
       "/shots/task-manager-task.webp"
     ],
     "featured": false,
-    "order": 5
+    "order": 5,
+    "fixes": [
+      "A clear message after three wrong sign-in codes",
+      "The first field is ready to type in when a dialog opens"
+    ]
   },
   {
     "role": "Full Stack Developer",
@@ -456,7 +470,10 @@
     "role": "Full Stack Developer",
     "liveDemo": "",
     "teamSize": "Solo",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/human-only-api-home.webp",
+      "/shots/human-only-api-attacks.webp"
+    ],
     "slug": "human-only-api",
     "title": "Human-Only API",
     "shortDescription": "An API that refuses Postman, copied cURL commands and scripts, and needs a fingerprint, face or PIN for every change.",
@@ -490,7 +507,7 @@
       "Recovery for a lost passkey"
     ],
     "github": "",
-    "thumbnail": "/thumbs/human-only-api.svg",
+    "thumbnail": "/shots/human-only-api-home.webp",
     "featured": false,
     "id": 28,
     "order": 10
@@ -866,9 +883,7 @@
     "github": "",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
+    "screenshots": [],
     "featured": false,
     "order": 18
   },
@@ -919,12 +934,16 @@
   },
   {
     "role": "Full Stack Developer",
-    "screenshots": [],
+    "screenshots": [
+      "/shots/developer-tools-home.webp",
+      "/shots/developer-tools-json.webp",
+      "/shots/developer-tools-interview.webp"
+    ],
     "liveDemo": "",
     "slug": "developer-tools-suite",
     "title": "Developer Tools Suite",
-    "shortDescription": "20+ browser-based developer tools (JSON, JWT, regex, SQL, CSV charts, API client, QR, diff) plus interview prep with an AI mock interviewer.",
-    "fullDescription": "A web app that bundles everyday developer utilities that run entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
+    "shortDescription": "17 browser-based developer tools (JSON, JWT, regex, SQL, CSV charts, API client, QR, diff) plus interview prep with an AI mock interviewer.",
+    "fullDescription": "A web app that bundles everyday developer utilities, most of them running entirely in the browser — JSON formatter, JWT decoder, regex tester, Base64/URL encoders, SQL formatter, CSV viewer with charts, text diff, QR generator, API client, database toolkit and an ATS resume scorer — alongside an interview-prep section with frameworks, progress tracking and an AI mock interviewer. Deployed on Vercel with SEO per tool.",
     "category": [
       "Frontend",
       "Developer Tools",
@@ -941,7 +960,7 @@
       "Vercel"
     ],
     "features": [
-      "20+ client-side developer tools",
+      "17 developer tools, 13 of them running fully in the browser",
       "Device preview: test a site on 17 device sizes, with up to 4 side by side",
       "CSV viewer with instant charts",
       "API client and database toolkit",
@@ -960,10 +979,15 @@
       "Saved interview history"
     ],
     "github": "",
-    "thumbnail": "/thumbs/developer-tools-suite.svg",
+    "thumbnail": "/shots/developer-tools-home.webp",
     "featured": false,
     "id": 15,
-    "order": 20
+    "order": 20,
+    "fixes": [
+      "Database toolkit load size cut from 677 KB to 72 KB",
+      "No more unstyled flash while a page loads",
+      "Fixed the crashes found in a full audit of the tools"
+    ]
   },
   {
     "id": 2,
@@ -1005,12 +1029,18 @@
     ],
     "github": "https://github.com/prafulk9155/dynamic_portfolio",
     "liveDemo": "https://prafulstack.online",
-    "thumbnail": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "thumbnail": "/shots/portfolio-home.webp",
     "screenshots": [
-      "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "/shots/portfolio-home.webp",
+      "/shots/portfolio-projects.webp"
     ],
     "featured": false,
-    "order": 21
+    "order": 21,
+    "fixes": [
+      "The contact form now really sends email",
+      "Pages open at the top after navigation",
+      "Sort, pagination and clear-all on the projects page"
+    ]
   },
   {
     "id": 4,
@@ -1055,9 +1085,7 @@
     "github": "",
     "liveDemo": "",
     "thumbnail": "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
+    "screenshots": [],
     "featured": false,
     "order": 22
   },
@@ -1104,9 +1132,7 @@
     "github": "https://github.com/praful-hobbies/blogging-backend",
     "liveDemo": "https://blog-app-backend-coral.vercel.app",
     "thumbnail": "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "screenshots": [
-      "https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
+    "screenshots": [],
     "featured": false,
     "order": 23
   },

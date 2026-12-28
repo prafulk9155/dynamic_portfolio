@@ -1,9 +1,11 @@
+import { useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ExternalLink, Github, Users, Clock, User, AlertTriangle, Rocket } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Github, Users, Clock, User, AlertTriangle, Rocket, Wrench } from 'lucide-react';
 import Badge from '../components/ui/Badge';
 import Button from '../components/ui/Button';
 import EmptyState from '../components/ui/EmptyState';
+import ProjectGraph from '../components/sections/ProjectGraph';
 import ProjectCard from '../components/cards/ProjectCard';
 import projects from '../data/projects.json';
 import { getCategoryColor } from '../utils/helpers';
@@ -12,6 +14,7 @@ import { ANIMATION_VARIANTS } from '../utils/constants';
 export default function ProjectDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
+  const [view, setView] = useState<'graph' | 'list'>('graph');
   const project = projects.find((p) => p.slug === slug);
 
   if (!project) {
@@ -29,7 +32,7 @@ export default function ProjectDetailPage() {
 
   return (
     <section className="py-20">
-      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div initial={ANIMATION_VARIANTS.fadeInUp.initial} animate={ANIMATION_VARIANTS.fadeInUp.animate}>
           <button
             onClick={() => navigate(-1)}
@@ -42,7 +45,7 @@ export default function ProjectDetailPage() {
             <div className="relative h-64 sm:h-80">
               <img
                 src={project.thumbnail}
-                alt={project.title}
+                alt={`${project.title} preview`}
                 className="h-full w-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />
@@ -85,26 +88,95 @@ export default function ProjectDetailPage() {
               </div>
 
               <div>
-                <h3 className="mb-3 text-lg font-semibold text-slate-200">Tech Stack</h3>
-                <div className="flex flex-wrap gap-2">
-                  {project.techStack.map((tech) => (
-                    <span key={tech} className="rounded-lg bg-slate-700/50 px-3 py-1.5 text-sm text-slate-300">
-                      {tech}
-                    </span>
-                  ))}
+                <div className="mb-4 flex items-center justify-between gap-3">
+                  <h2 className="text-lg font-semibold text-slate-200">Inside this project</h2>
+                  <div className="flex gap-1 rounded-lg border border-slate-700/50 p-1">
+                    {(['graph', 'list'] as const).map((option) => (
+                      <button
+                        key={option}
+                        type="button"
+                        onClick={() => setView(option)}
+                        aria-pressed={view === option}
+                        className={`rounded-md px-3 py-1 text-xs font-medium transition-colors ${
+                          view === option ? 'bg-teal-600 text-white' : 'text-slate-400 hover:text-slate-200'
+                        }`}
+                      >
+                        {option === 'graph' ? 'Graph' : 'List'}
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              </div>
 
-              <div>
-                <h3 className="mb-3 text-lg font-semibold text-slate-200">Features</h3>
-                <ul className="grid gap-2 sm:grid-cols-2">
-                  {project.features.map((feature) => (
-                    <li key={feature} className="flex items-start gap-2 text-sm text-slate-400">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-500" />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
+                {view === 'graph' ? (
+                  <ProjectGraph key={project.id} project={project} />
+                ) : (
+                  <div className="space-y-8">
+                    <div>
+                      <h3 className="mb-3 text-lg font-semibold text-slate-200">Tech Stack</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {project.techStack.map((tech) => (
+                          <span key={tech} className="rounded-lg bg-slate-700/50 px-3 py-1.5 text-sm text-slate-300">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div>
+                      <h3 className="mb-3 text-lg font-semibold text-slate-200">Features</h3>
+                      <ul className="grid gap-2 sm:grid-cols-2">
+                        {project.features.map((feature) => (
+                          <li key={feature} className="flex items-start gap-2 text-sm text-slate-400">
+                            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-500" />
+                            {feature}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    {project.fixes && project.fixes.length > 0 && (
+                      <div>
+                        <h3 className="mb-3 text-lg font-semibold text-slate-200">Fixed</h3>
+                        <ul className="space-y-2">
+                          {project.fixes.map((fix) => (
+                            <li key={fix} className="flex items-start gap-2 text-sm text-slate-400">
+                              <Wrench className="mt-0.5 h-4 w-4 shrink-0 text-amber-500" />
+                              {fix}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {project.challenges && project.challenges.length > 0 && (
+                      <div>
+                        <h3 className="mb-3 text-lg font-semibold text-slate-200">Challenges Solved</h3>
+                        <ul className="space-y-2">
+                          {project.challenges.map((challenge) => (
+                            <li key={challenge} className="flex items-start gap-2 text-sm text-slate-400">
+                              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-500" />
+                              {challenge}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {project.futureImprovements && project.futureImprovements.length > 0 && (
+                      <div>
+                        <h3 className="mb-3 text-lg font-semibold text-slate-200">Future Improvements</h3>
+                        <ul className="space-y-2">
+                          {project.futureImprovements.map((item) => (
+                            <li key={item} className="flex items-start gap-2 text-sm text-slate-400">
+                              <Rocket className="mt-0.5 h-4 w-4 shrink-0 text-teal-500" />
+                              {item}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
 
               {project.screenshots && project.screenshots.length > 0 && (
@@ -122,34 +194,6 @@ export default function ProjectDetailPage() {
                       </a>
                     ))}
                   </div>
-                </div>
-              )}
-
-              {project.challenges && project.challenges.length > 0 && (
-                <div>
-                  <h3 className="mb-3 text-lg font-semibold text-slate-200">Challenges Solved</h3>
-                  <ul className="space-y-2">
-                    {project.challenges.map((challenge) => (
-                      <li key={challenge} className="flex items-start gap-2 text-sm text-slate-400">
-                        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-500" />
-                        {challenge}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-              {project.futureImprovements && project.futureImprovements.length > 0 && (
-                <div>
-                  <h3 className="mb-3 text-lg font-semibold text-slate-200">Future Improvements</h3>
-                  <ul className="space-y-2">
-                    {project.futureImprovements.map((item) => (
-                      <li key={item} className="flex items-start gap-2 text-sm text-slate-400">
-                        <Rocket className="mt-0.5 h-4 w-4 shrink-0 text-teal-500" />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
                 </div>
               )}
             </div>
